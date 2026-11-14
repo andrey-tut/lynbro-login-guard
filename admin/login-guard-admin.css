@@ -1,0 +1,188 @@
+/**
+ * Login Guard's own screens.
+ *
+ * Only what the shared Lynbro shell does not already cover, and only ever
+ * repainting native wp-admin controls rather than replacing them — the tables,
+ * buttons and form rows here are WordPress's own, so they keep working in every
+ * admin colour scheme and stay as accessible as core made them.
+ */
+
+/* The status lines that head every one of our screens. */
+.lynbro-lg-status {
+  margin: 16px 0 20px;
+  padding: 0;
+  list-style: none;
+}
+.lynbro-lg-status li {
+  position: relative;
+  margin: 0 0 6px;
+  padding: 8px 12px 8px 34px;
+  border: 1px solid var(--lynbro-line, #e2ebe6);
+  border-left-width: 4px;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--lynbro-ink, #16271f);
+  font-size: 13.5px;
+}
+.lynbro-lg-status li::before {
+  position: absolute;
+  left: 12px;
+  top: 8px;
+  font-weight: 700;
+}
+.lynbro-lg-status li.tone-ok {
+  border-left-color: var(--lynbro-green, #1a7f5a);
+}
+.lynbro-lg-status li.tone-ok::before {
+  content: "\2713";
+  color: var(--lynbro-green, #1a7f5a);
+}
+.lynbro-lg-status li.tone-warn {
+  border-left-color: var(--lynbro-accent, #c8102e);
+}
+.lynbro-lg-status li.tone-warn::before {
+  content: "!";
+  color: var(--lynbro-accent, #c8102e);
+}
+.lynbro-lg-status li.tone-info {
+  border-left-color: #9aaba3;
+}
+.lynbro-lg-status li.tone-info::before {
+  content: "\2022";
+  color: #9aaba3;
+}
+
+/* The two things people came to this screen for. */
+.lynbro-lg-address .lynbro-lg-url code {
+  display: inline-block;
+  padding: 10px 16px;
+  font-size: 16px;
+  background: var(--lynbro-soft, #f3f8f5);
+  border: 1px solid var(--lynbro-line, #e2ebe6);
+  border-radius: 10px;
+  word-break: break-all;
+}
+.lynbro-lg-escape .lynbro-lg-hatch {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #16271f;
+  color: #eaf3ee;
+  border-radius: 8px;
+  word-break: break-all;
+}
+
+.lynbro-lg-counts .lynbro-card {
+  text-align: center;
+}
+.lynbro-lg-counts .lynbro-card h3 {
+  font-size: 30px;
+  margin: 0 0 4px;
+}
+.lynbro-lg-counts .lynbro-card p {
+  margin: 0;
+  flex: 0 0 auto;
+}
+
+/* Journal. */
+.lynbro-lg-filters {
+  margin: 12px 0;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.lynbro-lg-bulk {
+  margin: 0 0 14px;
+}
+.lynbro-lg-log td {
+  vertical-align: top;
+}
+.lynbro-lg-rowform {
+  display: inline-block;
+  margin: 0 4px 4px 0;
+}
+.lynbro-badge.lynbro-lg-blocked,
+.lynbro-badge.lynbro-lg-locked {
+  background: #fbe9ec;
+  color: #99182a;
+}
+.lynbro-badge.lynbro-lg-twofactor {
+  background: #fdf3e3;
+  color: #8a5a10;
+}
+.lynbro-badge.lynbro-lg-success,
+.lynbro-badge.lynbro-lg-twofactor_ok {
+  background: #e6f4ec;
+  color: #14694a;
+}
+
+/* Settings: radio groups need a little air to read as groups. */
+.lynbro-lg-radios {
+  margin: 0 0 18px;
+  padding: 12px 16px;
+  border: 1px solid var(--lynbro-line, #e2ebe6);
+  border-radius: 10px;
+  background: #fff;
+}
+.lynbro-lg-radios legend {
+  padding: 0 4px;
+}
+.lynbro-lg-radios p {
+  margin: 6px 0;
+}
+.lynbro-lg-inline {
+  display: inline-block;
+  margin: 0 14px 6px 0;
+}
+
+/* Two-factor set-up on the profile screen. */
+.lynbro-lg-profile {
+  max-width: 900px;
+}
+.lynbro-lg-enrol {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+.lynbro-lg-qr {
+  padding: 12px;
+  background: #fff;
+  border: 1px solid var(--lynbro-line, #e2ebe6);
+  border-radius: 12px;
+  line-height: 0;
+}
+.lynbro-lg-secret {
+  flex: 1 1 320px;
+  min-width: 280px;
+}
+.lynbro-lg-secret code {
+  font-size: 15px;
+  letter-spacing: 0.5px;
+}
+.lynbro-lg-codes {
+  margin: 16px 0;
+  padding: 14px 18px;
+  border: 1px solid var(--lynbro-line, #e2ebe6);
+  border-left: 4px solid var(--lynbro-green, #1a7f5a);
+  border-radius: 10px;
+  background: var(--lynbro-soft, #f3f8f5);
+}
+.lynbro-lg-codes ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 4px 16px;
+  margin: 8px 0 10px;
+}
+.lynbro-lg-codes li {
+  margin: 0;
+}
+
+@media screen and (max-width: 782px) {
+  .lynbro-lg-enrol {
+    gap: 16px;
+  }
+  .lynbro-lg-address .lynbro-lg-url code {
+    font-size: 14px;
+  }
+}
