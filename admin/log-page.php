@@ -49,7 +49,8 @@ function lynbro_login_guard_render_log_page() {
 
 		<form method="get" class="lynbro-lg-filters">
 			<input type="hidden" name="page" value="lynbro-login-guard-log" />
-			<select name="event">
+			<label for="lynbro-lg-filter-event" class="screen-reader-text"><?php esc_html_e( 'Show events', 'lynbro-login-guard' ); ?></label>
+			<select name="event" id="lynbro-lg-filter-event">
 				<?php foreach ( $views as $value => $label ) : ?>
 					<option value="<?php echo esc_attr( (string) $value ); ?>" <?php selected( $event, (string) $value ); ?>>
 						<?php echo esc_html( $label ); ?>

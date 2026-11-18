@@ -19,6 +19,7 @@ function lynbro_login_guard_uninstall_site() {
 	global $wpdb;
 
 	delete_option( 'lynbro_login_guard_options' );
+	delete_option( 'lynbro_login_guard_own_settings' );
 	delete_option( 'lynbro_login_guard_version' );
 
 	foreach ( array( 'lynbro_login_guard_log', 'lynbro_login_guard_blocks' ) as $suffix ) {
@@ -42,6 +43,7 @@ function lynbro_login_guard_uninstall_site() {
 }
 
 if ( is_multisite() ) {
+	delete_site_option( 'lynbro_login_guard_network_options' );
 	foreach ( get_sites( array( 'fields' => 'ids', 'number' => 0 ) ) as $lynbro_login_guard_blog_id ) {
 		switch_to_blog( $lynbro_login_guard_blog_id );
 		lynbro_login_guard_uninstall_site();

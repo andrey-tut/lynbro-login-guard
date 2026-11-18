@@ -12,6 +12,8 @@
 defined( 'ABSPATH' ) || exit;
 
 define( 'LYNBRO_LOGIN_GUARD_OPTION', 'lynbro_login_guard_options' );
+define( 'LYNBRO_LOGIN_GUARD_NETWORK_OPTION', 'lynbro_login_guard_network_options' ); // Site option: the network's settings.
+define( 'LYNBRO_LOGIN_GUARD_OWN_OPTION', 'lynbro_login_guard_own_settings' );        // Per site: 1 = this site keeps its own.
 
 /**
  * Default settings.
@@ -83,14 +85,116 @@ function lynbro_login_guard_default_options() {
  * @return array<string,mixed>
  */
 function lynbro_login_guard_options() {
-	if ( ! isset( $GLOBALS['lynbro_login_guard_options_cache'] ) ) {
-		$stored = get_option( LYNBRO_LOGIN_GUARD_OPTION, array() );
-		$GLOBALS['lynbro_login_guard_options_cache'] = wp_parse_args(
+	// Keyed per site: a request that switches between sites of a network must
+	// never answer for one site with another site's settings.
+	$key = lynbro_login_guard_uses_network_settings() ? 'network' : 'site-' . get_current_blog_id();
+	if ( ! isset( $GLOBALS['lynbro_login_guard_options_cache'][ $key ] ) ) {
+		$stored = 'network' === $key
+			? get_site_option( LYNBRO_LOGIN_GUARD_NETWORK_OPTION, array() )
+			: get_option( LYNBRO_LOGIN_GUARD_OPTION, array() );
+		$GLOBALS['lynbro_login_guard_options_cache'][ $key ] = wp_parse_args(
 			is_array( $stored ) ? $stored : array(),
 			lynbro_login_guard_default_options()
 		);
 	}
-	return $GLOBALS['lynbro_login_guard_options_cache'];
+	return $GLOBALS['lynbro_login_guard_options_cache'][ $key ];
+}
+
+/**
+ * Is the plugin switched on for the whole network?
+ *
+ * Then one set of settings, kept on the network, protects every site — the
+ * ones that exist today and the ones created tomorrow — without anything
+ * being written into each site. Exactly what WPS Hide Login and friends do on
+ * a network, so moving over changes nothing a visitor can see.
+ *
+ * @return bool
+ */
+function lynbro_login_guard_network_mode() {
+	if ( ! is_multisite() ) {
+		return false;
+	}
+	$network = (array) get_site_option( 'active_sitewide_plugins', array() );
+	return isset( $network[ plugin_basename( LYNBRO_LOGIN_GUARD_FILE ) ] );
+}
+
+/**
+ * Does this site (or this screen) follow the network's settings?
+ *
+ * Network admin screens always edit the network's settings. A site follows
+ * them unless a network administrator gave it its own.
+ *
+ * @param int|null $blog_id Site id; null for the current one.
+ * @return bool
+ */
+function lynbro_login_guard_uses_network_settings( $blog_id = null ) {
+	if ( ! lynbro_login_guard_network_mode() ) {
+		return false;
+	}
+	if ( null === $blog_id && function_exists( 'is_network_admin' ) && is_network_admin() ) {
+		return true;
+	}
+	$own = null === $blog_id ? get_option( LYNBRO_LOGIN_GUARD_OWN_OPTION ) : get_blog_option( (int) $blog_id, LYNBRO_LOGIN_GUARD_OWN_OPTION );
+	return empty( $own );
+}
+
+/**
+ * Who may give one site its own settings or put it back on the network's.
+ *
+ * Network administrators only, by default: a site administrator who could
+ * switch the guard off for their own site would be a hole in the network's.
+ *
+ * @return bool
+ */
+function lynbro_login_guard_can_override_site() {
+	$cap = (string) apply_filters( 'lynbro_login_guard_site_override_cap', 'manage_network_options' );
+	return current_user_can( $cap );
+}
+
+/**
+ * Give the current site its own settings (a copy of the network's to start
+ * from), or put it back on the network's. The site's own copy is kept either
+ * way, so switching back and forth loses nothing.
+ *
+ * @param bool $own True for own settings.
+ * @return void
+ */
+function lynbro_login_guard_set_site_own( $own ) {
+	if ( $own ) {
+		$network = wp_parse_args( (array) get_site_option( LYNBRO_LOGIN_GUARD_NETWORK_OPTION, array() ), lynbro_login_guard_default_options() );
+		update_option( LYNBRO_LOGIN_GUARD_OPTION, $network );
+		update_option( LYNBRO_LOGIN_GUARD_OWN_OPTION, 1 );
+	} else {
+		delete_option( LYNBRO_LOGIN_GUARD_OWN_OPTION );
+	}
+	lynbro_login_guard_flush_options_cache();
+}
+
+/**
+ * Sites of the network on which a login address is already taken by a page,
+ * post, category or tag, so the shared address would be a 404 there.
+ *
+ * @param string $slug Proposed address.
+ * @return array<int,string> blog_id => "site: reason".
+ */
+function lynbro_login_guard_network_slug_collisions( $slug ) {
+	$out = array();
+	if ( ! is_multisite() || '' === (string) $slug ) {
+		return $out;
+	}
+	foreach ( get_sites( array( 'fields' => 'ids', 'number' => 1000 ) ) as $blog_id ) {
+		if ( ! lynbro_login_guard_uses_network_settings( (int) $blog_id ) ) {
+			continue;
+		}
+		switch_to_blog( (int) $blog_id );
+		$problem = lynbro_login_guard_slug_collision( $slug );
+		$name    = untrailingslashit( preg_replace( '#^https?://#', '', home_url( '/' ) ) );
+		restore_current_blog();
+		if ( '' !== $problem ) {
+			$out[ (int) $blog_id ] = $name . ': ' . $problem;
+		}
+	}
+	return $out;
 }
 
 /**

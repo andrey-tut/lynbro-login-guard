@@ -3,7 +3,7 @@
  * Plugin Name:       Lynbro Login Guard
  * Plugin URI:        https://plugins.lynbro.dk/lynbro-login-guard
  * Description:       Move wp-login.php to an address you choose, limit failed sign-ins and add app-based two-factor. Everything runs on your own server, every block says why, and one line in wp-config.php always gets you back in.
- * Version:           0.2.4
+ * Version:           0.3.1
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            Lynbro
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LYNBRO_LOGIN_GUARD_VERSION', '0.2.4' );
+define( 'LYNBRO_LOGIN_GUARD_VERSION', '0.3.1' );
 define( 'LYNBRO_LOGIN_GUARD_FILE', __FILE__ );
 define( 'LYNBRO_LOGIN_GUARD_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LYNBRO_LOGIN_GUARD_URL', plugin_dir_url( __FILE__ ) );
@@ -59,6 +59,7 @@ if ( is_admin() ) {
 	require_once LYNBRO_LOGIN_GUARD_DIR . 'admin/menu.php';
 	require_once LYNBRO_LOGIN_GUARD_DIR . 'admin/dashboard.php';
 	require_once LYNBRO_LOGIN_GUARD_DIR . 'admin/settings.php';
+	require_once LYNBRO_LOGIN_GUARD_DIR . 'admin/network.php';
 	require_once LYNBRO_LOGIN_GUARD_DIR . 'admin/log-page.php';
 	require_once LYNBRO_LOGIN_GUARD_DIR . 'admin/profile.php';
 }
@@ -75,6 +76,10 @@ if ( is_admin() ) {
  */
 function lynbro_login_guard_activate( $network_wide = false ) {
 	if ( $network_wide && is_multisite() ) {
+		// One set of settings for the whole network, in force from this moment on
+		// every site (the failed-sign-in limit is on by default). Sites never get
+		// a copy written into them; a new site simply follows it too.
+		add_site_option( LYNBRO_LOGIN_GUARD_NETWORK_OPTION, lynbro_login_guard_default_options() );
 		foreach ( get_sites( array( 'fields' => 'ids', 'number' => 0 ) ) as $blog_id ) {
 			switch_to_blog( $blog_id );
 			lynbro_login_guard_activate_site();

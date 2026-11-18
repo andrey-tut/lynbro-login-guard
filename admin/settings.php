@@ -138,20 +138,36 @@ function lynbro_login_guard_render_settings() {
 	}
 	$options = lynbro_login_guard_options();
 	$signal  = lynbro_login_guard_country_signal();
+	$network = is_network_admin();
 	?>
 	<div class="wrap lynbro-wrap lynbro-lg">
-		<h1><?php esc_html_e( 'Login Guard settings', 'lynbro-login-guard' ); ?></h1>
+		<h1><?php echo esc_html( $network ? __( 'Login Guard settings for the network', 'lynbro-login-guard' ) : __( 'Login Guard settings', 'lynbro-login-guard' ) ); ?></h1>
 		<?php
-		lynbro_login_guard_tabs( 'lynbro-login-guard-settings' );
+		if ( ! $network ) {
+			lynbro_login_guard_tabs( 'lynbro-login-guard-settings' );
+		}
 		// A custom admin page does not get options.php's notices on its own:
 		// without this, "Settings saved" and every refusal with its reason (a
 		// login address a page already owns, a proxy nobody named) vanish.
 		settings_errors();
-		lynbro_login_guard_print_status();
+		if ( $network ) {
+			echo '<p class="description">' . esc_html__( 'These settings protect every site of the network that has no settings of its own — including sites created later.', 'lynbro-login-guard' ) . '</p>';
+		} else {
+			lynbro_login_guard_print_status();
+		}
+		if ( lynbro_login_guard_print_network_notice() ) {
+			echo '</div>';
+			return;
+		}
 		?>
 
+		<?php if ( $network ) : ?>
+		<form method="post" action="<?php echo esc_url( network_admin_url( 'edit.php?action=lynbro_login_guard_network' ) ); ?>">
+			<?php wp_nonce_field( 'lynbro_login_guard_network' ); ?>
+		<?php else : ?>
 		<form method="post" action="options.php">
 			<?php settings_fields( 'lynbro_login_guard' ); ?>
+		<?php endif; ?>
 
 			<h2><?php esc_html_e( 'Where the sign-in page lives', 'lynbro-login-guard' ); ?></h2>
 			<p class="description">

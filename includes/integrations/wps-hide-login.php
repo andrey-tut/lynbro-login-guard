@@ -95,7 +95,11 @@ function lynbro_login_guard_import_wps() {
 	} else {
 		$options['hidden_behaviour'] = '404';
 	}
-	update_option( LYNBRO_LOGIN_GUARD_OPTION, $options );
+	if ( lynbro_login_guard_uses_network_settings() ) {
+		update_site_option( LYNBRO_LOGIN_GUARD_NETWORK_OPTION, $options );
+	} else {
+		update_option( LYNBRO_LOGIN_GUARD_OPTION, $options );
+	}
 	lynbro_login_guard_flush_options_cache();
 	return '';
 }

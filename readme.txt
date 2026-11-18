@@ -4,7 +4,7 @@ Tags: hide login, login security, two factor, limit login attempts, brute force
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.4
+Stable tag: 0.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -301,6 +301,15 @@ each address so its log names the same reason.
 4. Setting up two-factor sign-in, with the QR code drawn on your own server.
 
 == Changelog ==
+
+= 0.3.1 =
+* Journal: the event filter has a label for screen readers (axe "select-name").
+
+= 0.3.0 =
+* Multisite: network-activate Login Guard and one set of settings protects every site of the network from that moment — including sites created later — without writing anything into each site. Network Admin → Settings → Login Guard holds them. A network administrator can give one site its own settings and put it back on the network's; site administrators cannot switch the guard off for their own site.
+* The network's login address is checked against every site that follows it: an address a page, post, category or tag already uses on any of them is refused, naming the sites.
+* Moving over from WPS Hide Login on a network takes its network-wide address into the network settings.
+* Settings are now read per site within one request, so code that switches between sites never sees another site's settings.
 
 = 0.2.4 =
 * Internal: the 404 for the old address no longer defines WP_USE_THEMES (it uses the wp_using_themes filter), and the "back to wp-login.php" address comes from the plugin's one login-address function.

@@ -98,6 +98,20 @@ function lynbro_login_guard_watch_slug_change( $old, $new ) {
 add_action( 'update_option_' . LYNBRO_LOGIN_GUARD_OPTION, 'lynbro_login_guard_watch_slug_change', 10, 2 );
 
 /**
+ * The network's address changed: same journal row and mail, from the main site.
+ *
+ * @param string $option Option name.
+ * @param mixed  $value  New value.
+ * @param mixed  $old    Old value.
+ * @return void
+ */
+function lynbro_login_guard_watch_network_slug_change( $option, $value, $old ) {
+	unset( $option );
+	lynbro_login_guard_watch_slug_change( $old, $value );
+}
+add_action( 'update_site_option_' . LYNBRO_LOGIN_GUARD_NETWORK_OPTION, 'lynbro_login_guard_watch_network_slug_change', 10, 3 );
+
+/**
  * Write the "here is your sign-in address" mail.
  *
  * @param string $url    The address that now works.
