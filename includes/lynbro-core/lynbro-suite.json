@@ -112,7 +112,7 @@
       "icon": "🔐",
       "tagline": "Move wp-login.php, limit failed sign-ins and add app-based two-factor — with three ways back in.",
       "menu_position": 32,
-      "wporg": false,
+      "wporg": true,
       "fits": [
         "accounts"
       ]
@@ -168,7 +168,7 @@
       "wporg": false
     },
     {
-      "slug": "lynbro-seo",
+      "slug": "lynbro-seo-schema",
       "name": "SEO",
       "icon": "🔎",
       "tagline": "Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing phones home.",
@@ -276,6 +276,14 @@
       "icon": "🔑",
       "tagline": "JSON Web Tokens for the REST API that you can actually revoke, with scopes and a journal of refusals.",
       "menu_position": 70,
+      "wporg": false
+    },
+    {
+      "slug": "lynbro-blocks",
+      "name": "Blocks",
+      "icon": "🧱",
+      "tagline": "Comparison tables, price calculators and server-coloured code, in your theme's colours.",
+      "menu_position": 71,
       "wporg": false
     }
   ]

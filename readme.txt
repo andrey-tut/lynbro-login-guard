@@ -4,7 +4,7 @@ Tags: hide login, login security, two factor, limit login attempts, brute force
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.3.1
+Stable tag: 0.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -301,6 +301,10 @@ each address so its log names the same reason.
 4. Setting up two-factor sign-in, with the QR code drawn on your own server.
 
 == Changelog ==
+
+= 0.3.2 =
+* Translations ship with the plugin: Danish, Ukrainian, Polish and Russian. Until WordPress.org has a language pack for Lynbro Login Guard, these are used, so a Danish admin sees the screens in Danish.
+* "Our plugins": Lynbro Login Guard is shown as available on WordPress.org, and newer Lynbro plugins are listed.
 
 = 0.3.1 =
 * Journal: the event filter has a label for screen readers (axe "select-name").

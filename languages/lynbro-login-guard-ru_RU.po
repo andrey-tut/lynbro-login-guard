@@ -1,0 +1,1935 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the lynbro-login-guard 0.1.0 package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: lynbro-login-guard 0.1.0\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-09-09 17:55+0200\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: admin/dashboard.php:21 admin/log-page.php:22 admin/settings.php:137
+msgid "You do not have permission to view this page."
+msgstr "У вас нет прав для просмотра этой страницы."
+
+#: admin/dashboard.php:32 admin/menu.php:18 admin/menu.php:19
+msgid "Login Guard"
+msgstr "Login Guard"
+
+#: admin/dashboard.php:40
+msgid "Your sign-in address"
+msgstr "Ваш адрес для входа"
+
+#: admin/dashboard.php:43
+msgid "Bookmark it. This is the only address that shows the sign-in form."
+msgstr ""
+"Добавьте в закладки. Это единственный адрес, который показывает форму входа."
+
+#: admin/dashboard.php:48
+msgid "If you ever cannot get in"
+msgstr "Если вы когда-нибудь не сможете войти"
+
+#: admin/dashboard.php:50
+msgid ""
+"Add this one line to wp-config.php. Every guard in this plugin switches off,"
+" the sign-in page goes back to where WordPress put it, and not one setting "
+"is lost. Take the line out again when you are back in."
+msgstr ""
+"Добавьте эту одну строку в wp-config.php. Все меры защиты этого плагина "
+"отключатся, страница входа вернётся на место, заданное WordPress, и ни одна "
+"настройка не будет потеряна. Уберите строку снова, когда войдёте обратно."
+
+#: admin/dashboard.php:57
+#, php-format
+msgid "On this install that file is at %s."
+msgstr "В этой установке этот файл находится по адресу %s."
+
+#: admin/dashboard.php:63
+msgid ""
+"With WP-CLI: wp lynbro-login-guard url prints the address, and wp lynbro-"
+"login-guard off puts the page back."
+msgstr ""
+"Через WP-CLI: wp lynbro-login-guard url выводит адрес, а wp lynbro-login-"
+"guard off возвращает страницу на место."
+
+#: admin/dashboard.php:70
+#, php-format
+msgid ""
+"Whenever the address changes, it is also e-mailed to %s from your own site."
+msgstr ""
+"Каждый раз при изменении адрес также отправляется по e-mail на %s с вашего "
+"сайта."
+
+#: admin/dashboard.php:79
+msgid "The last seven days"
+msgstr "Последние семь дней"
+
+#: admin/dashboard.php:81
+msgid ""
+"Nothing to report yet. Once anything is refused or held out, it shows up "
+"here and in the journal, with the reason."
+msgstr ""
+"Пока нечего сообщить. Как только что-то будет отклонено или задержано, это "
+"появится здесь и в журнале с указанием причины."
+
+#: admin/dashboard.php:93
+msgid "Open the journal"
+msgstr "Открыть журнал"
+
+#: admin/dashboard.php:100
+msgid "Currently held out"
+msgstr "Сейчас задержано"
+
+#: admin/dashboard.php:102
+msgid ""
+"Nobody. Every lockout ends on its own; this list is only what has not run "
+"out yet."
+msgstr ""
+"Никого. Каждая блокировка заканчивается сама; в этом списке только то, срок "
+"чего ещё не истёк."
+
+#: admin/dashboard.php:107
+msgid "Address or username"
+msgstr "Адрес или имя пользователя"
+
+#: admin/dashboard.php:108 admin/log-page.php:86
+msgid "Why"
+msgstr "Причина"
+
+#: admin/dashboard.php:109
+msgid "Ends in"
+msgstr "Истекает через"
+
+#: admin/dashboard.php:122
+msgid "username"
+msgstr "имя пользователя"
+
+#: admin/dashboard.php:123
+msgid "address"
+msgstr "адрес"
+
+#: admin/dashboard.php:130
+#, php-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d минута"
+msgstr[1] "%d минуты"
+msgstr[2] "%d минуты"
+
+#: admin/dashboard.php:138
+msgid "Let them back in"
+msgstr "Разблокировать"
+
+#: admin/dashboard.php:179 admin/profile.php:32 admin/settings.php:255
+#: includes/twofactor.php:160
+msgid "Two-factor sign-in"
+msgstr "Вход с двухфакторной аутентификацией"
+
+#: admin/dashboard.php:185
+#, php-format
+msgid ""
+"Required for: %s. Accounts in those roles are taken to their profile to set "
+"it up, not refused — refusing would lock out everybody the moment you "
+"switched it on."
+msgstr ""
+"Требуется для: %s. Учетные записи в этих ролях перенаправляются в свой "
+"профиль для настройки, а не отклоняются — отклонение заблокировало бы всех в"
+" момент включения."
+
+#: admin/dashboard.php:191
+msgid ""
+"Offered to everybody, required of nobody. Each person turns it on from their"
+" own profile."
+msgstr ""
+"Предлагается всем, не требуется никому. Каждый включает это в своём профиле."
+
+#: admin/dashboard.php:195
+msgid "Nobody has set it up yet."
+msgstr "Ещё никто не настроил это."
+
+#: admin/dashboard.php:205
+#, php-format
+msgid "Set up by: %s"
+msgstr "Настроено: %s"
+
+#: admin/dashboard.php:213
+msgid "Set up your own"
+msgstr "Настроить для себя"
+
+#: admin/dashboard.php:233 admin/log-page.php:205
+msgid "You do not have permission to do that."
+msgstr "У вас нет прав для этого действия."
+
+#: admin/dashboard.php:245 admin/log-page.php:217
+#, php-format
+msgid ""
+"%s can sign in again, and the failures that caused the block have been "
+"forgotten."
+msgstr ""
+"%s может снова войти, а неудачные попытки, из-за которых была блокировка, "
+"забыты."
+
+#: admin/log-page.php:39
+msgid "What was stopped"
+msgstr "Что было остановлено"
+
+#: admin/log-page.php:39
+msgid "Everything"
+msgstr "Всё"
+
+#: admin/log-page.php:44 admin/menu.php:34
+msgid "Login Guard journal"
+msgstr "Журнал Login Guard"
+
+#: admin/log-page.php:60
+msgid "Address, username or reason"
+msgstr "Адрес, имя пользователя или причина"
+
+#: admin/log-page.php:61
+msgid "Filter"
+msgstr "Фильтр"
+
+#: admin/log-page.php:68
+msgid "Export the journal (CSV)"
+msgstr "Экспортировать журнал (CSV)"
+
+#: admin/log-page.php:71
+msgid "Delete every entry in the journal?"
+msgstr "Удалить каждую запись в журнале?"
+
+#: admin/log-page.php:72
+msgid "Empty the journal"
+msgstr "Очистить журнал"
+
+#: admin/log-page.php:78
+msgid ""
+"Nothing here. Either nothing has happened yet, or the filter above is hiding"
+" it."
+msgstr ""
+"Здесь ничего нет. Либо пока ничего не произошло, либо это скрыто фильтром "
+"выше."
+
+#: admin/log-page.php:83
+msgid "When"
+msgstr "Когда"
+
+#: admin/log-page.php:84
+msgid "What happened"
+msgstr "Что произошло"
+
+#: admin/log-page.php:85
+msgid "Who"
+msgstr "Кто"
+
+#: admin/log-page.php:163
+msgid "Let this address back in"
+msgstr "Разрешить этому адресу снова входить"
+
+#: admin/log-page.php:166
+msgid "Let this username back in"
+msgstr "Разрешить этому имени пользователя снова входить"
+
+#: admin/log-page.php:169
+msgid "Never limit this address"
+msgstr "Никогда не ограничивать этот адрес"
+
+#: admin/log-page.php:228
+#, php-format
+msgid ""
+"%s is on the allow list now and will never be limited. You can take it off "
+"again in the settings."
+msgstr ""
+"%s теперь в списке разрешённых и никогда не будет ограничен. Вы можете "
+"убрать его оттуда в настройках."
+
+#: admin/log-page.php:236
+msgid ""
+"The journal is empty. Lockouts that were already running are unaffected."
+msgstr "Журнал пуст. Уже начавшиеся блокировки не затрагиваются."
+
+#: admin/menu.php:26 admin/settings.php:143
+msgid "Login Guard settings"
+msgstr "Настройки Login Guard"
+
+#: admin/menu.php:27
+msgid "— Login Guard settings"
+msgstr "— Настройки Login Guard"
+
+#: admin/menu.php:35
+msgid "— Login Guard journal"
+msgstr "— Журнал Login Guard"
+
+#: admin/menu.php:51
+msgid "Overview"
+msgstr "Обзор"
+
+#: admin/menu.php:52 lynbro-login-guard.php:163
+msgid "Settings"
+msgstr "Настройки"
+
+#: admin/menu.php:53
+msgid "Journal"
+msgstr "Журнал"
+
+#: admin/menu.php:104
+#, php-format
+msgid ""
+"Every guard is switched off, because %s is in your wp-config.php. Your "
+"settings are untouched — take that line out and they come straight back."
+msgstr ""
+"Все защиты отключены, потому что %s указан в вашем wp-config.php. Ваши "
+"настройки не затронуты — уберите эту строку, и они сразу вернутся."
+
+#: admin/menu.php:115
+#, php-format
+msgid "The sign-in page answers at %s. wp-login.php does not show the form."
+msgstr ""
+"Страница входа открывается по адресу %s. wp-login.php не показывает форму."
+
+#: admin/menu.php:120
+#, php-format
+msgid ""
+"The sign-in page is at its usual address, %s. Moving it is switched off."
+msgstr "Страница входа находится по обычному адресу, %s. Перенос отключён."
+
+#: admin/menu.php:128
+#, php-format
+msgid ""
+"After %1$d failed sign-ins from one address within %2$d minutes, that "
+"address waits %3$d minutes."
+msgstr ""
+"После %1$d неудачных входов с одного адреса в течение %2$d минут этот адрес "
+"ждёт %3$d минут."
+
+#: admin/menu.php:136
+msgid ""
+"Failed sign-ins are not being limited. Anyone can guess passwords as fast as"
+" your server will answer."
+msgstr ""
+"Неудачные входы не ограничиваются. Любой может перебирать пароли так быстро,"
+" как отвечает ваш сервер."
+
+#: admin/profile.php:36
+msgid ""
+"Two-factor sign-in is switched off for the whole site by a line in wp-"
+"config.php."
+msgstr "Двухфакторный вход отключён для всего сайта строкой в wp-config.php."
+
+#: admin/profile.php:45
+msgid ""
+"This account has not set up two-factor sign-in. Only the account holder can "
+"set it up, because only they can hold the second factor."
+msgstr ""
+"Этот аккаунт не настроил двухфакторный вход. Настроить его может только "
+"владелец аккаунта, потому что только у него может быть второй фактор."
+
+#: admin/profile.php:49
+msgid ""
+"This account&#8217;s role is one you have said must use two-factor sign-in."
+msgstr ""
+"Роль этого аккаунта относится к тем, для которых вы указали обязательный "
+"двухфакторный вход."
+
+#: admin/profile.php:68
+msgid "On."
+msgstr "Вкл."
+
+#: admin/profile.php:69
+msgid ""
+"Signing in asks for a code from the authenticator app after the password."
+msgstr "При входе после пароля потребуется код из приложения-аутентификатора."
+
+#: admin/profile.php:75
+#, php-format
+msgid "%d recovery code left."
+msgid_plural "%d recovery codes left."
+msgstr[0] "Остался %d код восстановления."
+msgstr[1] "Осталось %d кодов восстановления."
+msgstr[2] "Осталось %d кодов восстановления."
+
+#: admin/profile.php:79
+msgid "Each one works once, for the day the phone is not to hand."
+msgstr ""
+"Каждый используется один раз, на случай, когда телефона нет под рукой."
+
+#: admin/profile.php:85
+msgid "Make a new set of recovery codes"
+msgstr "Создать новый набор кодов восстановления"
+
+#: admin/profile.php:89
+msgid "Switch two-factor sign-in off for this account?"
+msgstr "Отключить двухфакторный вход для этого аккаунта?"
+
+#: admin/profile.php:93
+msgid "Switch it off for my account"
+msgstr "Отключить для моего аккаунта"
+
+#: admin/profile.php:94
+msgid "Switch it off for this account"
+msgstr "Отключить для этого аккаунта"
+
+#: admin/profile.php:101
+msgid ""
+"Switching it off from here is the way back for somebody who has lost both "
+"their phone and their recovery codes. It is written to the Login Guard "
+"journal with your name on it."
+msgstr ""
+"Отключение здесь — это путь назад для того, кто потерял и телефон, и коды "
+"восстановления. Это будет записано в журнал Login Guard с вашим именем."
+
+#: admin/profile.php:126
+msgid "QR code for your authenticator app"
+msgstr "QR-код для вашего приложения-аутентификатора"
+
+#: admin/profile.php:129
+msgid ""
+"Scan this with an authenticator app — any of them will do — then type the "
+"six digits it shows, to prove your phone and this site agree. Nothing is "
+"switched on until they do."
+msgstr ""
+"Отсканируйте его любым приложением-аутентификатором — подойдёт любое — затем"
+" введите показанные шесть цифр, чтобы подтвердить, что ваш телефон и этот "
+"сайт согласны. Пока этого не сделаете, ничего не включится."
+
+#: admin/profile.php:137
+msgid ""
+"The QR code could not be drawn. Type the key below into the app by hand "
+"instead — it works exactly the same."
+msgstr ""
+"QR-код не удалось создать. Вместо этого введите ключ ниже в приложение "
+"вручную — это работает точно так же."
+
+#: admin/profile.php:142
+msgid "Or type this key in by hand"
+msgstr "Или введите этот ключ вручную"
+
+#: admin/profile.php:145
+msgid ""
+"The QR code is drawn on your own server. The key is not sent anywhere to "
+"make it — that is the one value that must never leave this site."
+msgstr ""
+"QR-код создаётся на вашем собственном сервере. Ключ никуда не отправляется "
+"для его создания — это единственное значение, которое никогда не должно "
+"покидать этот сайт."
+
+#: admin/profile.php:148
+msgid "Code from the app"
+msgstr "Код из приложения"
+
+#: admin/profile.php:154
+msgid "Switch on two-factor sign-in"
+msgstr "Включить двухфакторный вход"
+
+#: admin/profile.php:200
+msgid ""
+"Your recovery codes. Write them down now — this is the only time they are "
+"shown."
+msgstr ""
+"Ваши коды восстановления. Запишите их сейчас — это единственный раз, когда "
+"они показаны."
+
+#: admin/profile.php:207
+msgid ""
+"Each one signs you in once, instead of a code from the app. Only their "
+"hashes are kept here, so nobody can read them back — not you, not us."
+msgstr ""
+"Каждый из них позволяет войти один раз вместо кода из приложения. Здесь "
+"хранятся только их хэши, так что прочитать их обратно не сможет никто — ни "
+"вы, ни мы."
+
+#: admin/profile.php:258
+msgid ""
+"Two-factor sign-in was switched on for this account, after a code from the "
+"app matched."
+msgstr ""
+"Двухфакторный вход был включён для этого аккаунта после того, как код из "
+"приложения совпал."
+
+#: admin/settings.php:152
+msgid "Where the sign-in page lives"
+msgstr "Где находится страница входа"
+
+#: admin/settings.php:154
+msgid ""
+"Moving the page stops the automated traffic that only ever knocks on wp-"
+"login.php. It is not a lock — anybody who learns the new address can still "
+"knock — so treat it as one layer, with the attempt limit below doing the "
+"actual work."
+msgstr ""
+"Перемещение страницы останавливает автоматический поток запросов, который "
+"стучится только в wp-login.php. Это не замок — любой, кто узнает новый "
+"адрес, всё ещё сможет постучаться, — так что воспринимайте это как один из "
+"уровней защиты, а реальную работу выполняет лимит попыток ниже."
+
+#: admin/settings.php:159
+msgid "Move the sign-in page"
+msgstr "Переместить страницу входа"
+
+#: admin/settings.php:160
+msgid "The new address is e-mailed to you and shown on the Overview tab."
+msgstr ""
+"Новый адрес будет отправлен вам по e-mail и показан на вкладке «Обзор»."
+
+#: admin/settings.php:164
+msgid "New address"
+msgstr "Новый адрес"
+
+#: admin/settings.php:172
+msgid ""
+"Lower-case letters, numbers and hyphens. If a page, post, category or tag "
+"already uses that address, the setting is refused and says so — a login page"
+" hiding behind an existing page is the most common way this feature turns "
+"into a 404."
+msgstr ""
+"Строчные буквы, цифры и дефисы. Если этот адрес уже используется страницей, "
+"записью, рубрикой или меткой, настройка будет отклонена с соответствующим "
+"сообщением — страница входа, скрытая за существующей страницей, чаще всего и"
+" превращает эту функцию в 404."
+
+#: admin/settings.php:179
+msgid "What somebody gets at the old wp-login.php address"
+msgstr "Что кто-то увидит по старому адресу wp-login.php"
+
+#: admin/settings.php:181
+msgid "Your theme&#8217;s own 404 page"
+msgstr "Собственная 404-страница вашей темы&#8217;s"
+
+#: admin/settings.php:182
+msgid "The front page"
+msgstr "Главная страница"
+
+#: admin/settings.php:183
+msgid "An address you choose"
+msgstr "Адрес, который вы выберете"
+
+#: admin/settings.php:186
+msgid ""
+"Looks exactly like any other address that does not exist, which is the "
+"point."
+msgstr ""
+"Выглядит точно как любой другой несуществующий адрес — в этом и смысл."
+
+#: admin/settings.php:187
+msgid "Friendlier, but tells a visitor that something is there."
+msgstr "Более дружелюбно, но показывает посетителю, что там что-то есть."
+
+#: admin/settings.php:192
+msgid "Address to send them to"
+msgstr "Адрес, куда их перенаправить"
+
+#: admin/settings.php:202
+msgid "What a signed-out visitor gets at /wp-admin/"
+msgstr "Что увидит вышедший из системы посетитель по адресу /wp-admin/"
+
+#: admin/settings.php:204
+msgid "The same 404 as the old sign-in address"
+msgstr "Та же 404-страница, что и у старого адреса входа"
+
+#: admin/settings.php:205
+msgid "The sign-in page, remembering where they were going"
+msgstr "Страница входа, с запоминанием, куда они шли"
+
+#: admin/settings.php:208
+msgid ""
+"Nothing gives the new address away. The page they were trying to reach is "
+"not remembered, because there is nowhere safe to remember it to."
+msgstr ""
+"Новый адрес ничем не выдается. Страница, которую они пытались открыть, не "
+"запоминается, потому что безопасного места для этого нет."
+
+#: admin/settings.php:209
+msgid ""
+"More convenient: the link they clicked still works after signing in. But "
+"anybody who opens /wp-admin/ is shown the new address in their own address "
+"bar."
+msgstr ""
+"Удобнее: ссылка, по которой они перешли, продолжает работать после входа. Но"
+" любой, кто откроет /wp-admin/, увидит новый адрес в своей адресной строке."
+
+#: admin/settings.php:215
+msgid "E-mail the address to the site administrator whenever it changes"
+msgstr "Отправлять адрес администратору сайта каждый раз, когда он меняется"
+
+#: admin/settings.php:216
+msgid ""
+"Sent from your own site, through your own mail setup, to the address in "
+"Settings → General. Nothing is sent to us."
+msgstr ""
+"Отправляется с вашего собственного сайта, через вашу собственную почтовую "
+"настройку, на адрес в Настройки → Общие. Нам ничего не отправляется."
+
+#: admin/settings.php:220
+msgid "Failed sign-ins"
+msgstr "Неудачные попытки входа"
+
+#: admin/settings.php:222
+msgid ""
+"Two counters, answering two different questions. The first notices one "
+"machine working through passwords. The second notices one account being "
+"tried from everywhere at once, which the first cannot see."
+msgstr ""
+"Два счётчика отвечают на два разных вопроса. Первый замечает, что одна "
+"машина подбирает пароли. Второй замечает, что одну учётную запись пытаются "
+"использовать отовсюду сразу — того, чего первый не видит."
+
+#: admin/settings.php:225
+msgid "Limit failed sign-ins"
+msgstr "Ограничивать неудачные попытки входа"
+
+#: admin/settings.php:226
+msgid "Failures from one address:"
+msgstr "Неудачи с одного адреса:"
+
+#: admin/settings.php:226 admin/settings.php:228
+msgid "attempts"
+msgstr "попыток"
+
+#: admin/settings.php:227 admin/settings.php:229
+msgid "counted over:"
+msgstr "подсчитывать за:"
+
+#: admin/settings.php:227 admin/settings.php:229 admin/settings.php:230
+#: admin/settings.php:236
+msgid "minutes"
+msgstr "минут"
+
+#: admin/settings.php:228
+msgid "Failures for one username:"
+msgstr "Неудачи для одного имени пользователя:"
+
+#: admin/settings.php:230
+msgid "Then wait:"
+msgstr "Затем ждать:"
+
+#: admin/settings.php:233
+msgid "Double the wait each time the same address comes back"
+msgstr ""
+"Удваивать время ожидания каждый раз, когда с этого же адреса снова идут "
+"попытки"
+
+#: admin/settings.php:234
+msgid ""
+"A person who mistypes their password twice is not affected. Something that "
+"keeps coming back waits longer each time."
+msgstr ""
+"Человек, который дважды ошибся в пароле, не пострадает. То, что упорно "
+"возвращается, будет ждать всё дольше."
+
+#: admin/settings.php:236
+msgid "but never longer than:"
+msgstr "но не дольше, чем:"
+
+#: admin/settings.php:239
+msgid ""
+"Every lockout ends by itself. There is no permanent ban here, and there is "
+"not going to be one: a plugin that can put you outside your own site forever"
+" has stopped being a security tool."
+msgstr ""
+"Каждая блокировка заканчивается сама по себе. Здесь нет постоянного запрета "
+"и не будет: плагин, который может навсегда выставить вас за пределы "
+"собственного сайта, перестал быть инструментом безопасности."
+
+#: admin/settings.php:245
+msgid "Addresses that are never limited"
+msgstr "Адреса, на которые ограничения не распространяются"
+
+#: admin/settings.php:246
+msgid ""
+"One per line. A single address, or a range in CIDR form such as "
+"203.0.113.0/24. Your office, so a bad afternoon never locks the whole team "
+"out."
+msgstr ""
+"По одному в строке. Один адрес или диапазон в формате CIDR, например "
+"203.0.113.0/24. Ваша офисная сеть, чтобы неудачный день не заблокировал всю "
+"команду."
+
+#: admin/settings.php:250
+msgid "Addresses that may never sign in"
+msgstr "Адреса, которым никогда не разрешён вход"
+
+#: admin/settings.php:251
+msgid ""
+"One per line, same format. These are refused before the password is even "
+"looked at."
+msgstr ""
+"По одному в строке, тот же формат. Они отклоняются ещё до проверки пароля."
+
+#: admin/settings.php:259
+msgid "Offer two-factor sign-in with an authenticator app"
+msgstr "Предлагать двухфакторный вход с помощью приложения-аутентификатора"
+
+#: admin/settings.php:260
+msgid ""
+"Each person turns it on from their own profile. Codes are worked out on your"
+" server and in their app — nothing is sent anywhere."
+msgstr ""
+"Каждый включает его в своём профиле. Коды вычисляются на вашем сервере и в "
+"их приложении — ничего никуда не отправляется."
+
+#: admin/settings.php:265
+msgid "Accept codes this many steps either side of now:"
+msgstr "Принимать коды за столько шагов до и после текущего времени:"
+
+#: admin/settings.php:268
+msgid "× 30 seconds"
+msgstr "× 30 секунд"
+
+#: admin/settings.php:272
+msgid ""
+"One step allows for a phone clock that is up to half a minute out. Raise it "
+"only if people report codes being refused; every extra step is one more code"
+" an attacker could guess."
+msgstr ""
+"Один шаг допускает, что часы телефона могут отставать или спешить до "
+"полуминуты. Увеличивайте его только если люди сообщают об отклонённых кодах;"
+" каждый дополнительный шаг — это ещё один код, который может угадать "
+"атакующий."
+
+#: admin/settings.php:275
+msgid "What the sign-in page gives away"
+msgstr "Что выдаёт страница входа"
+
+#: admin/settings.php:279
+msgid "Say the same thing whether the username or the password was wrong"
+msgstr ""
+"Говорите одно и то же, независимо от того, неверно указаны имя пользователя "
+"или пароль"
+
+#: admin/settings.php:280
+msgid ""
+"WordPress normally says \"unknown username\", which tells a stranger which "
+"accounts exist. This also stops the lost-password form confirming an "
+"address."
+msgstr ""
+"WordPress обычно пишет «unknown username», а это выдаёт постороннему, какие "
+"учётные записи существуют. Это также не даёт форме восстановления пароля "
+"подтвердить адрес."
+
+#: admin/settings.php:284
+msgid "Ignore /?author=1 and the rest"
+msgstr "Игнорировать /?author=1 и остальное"
+
+#: admin/settings.php:285
+msgid ""
+"That address quietly redirects to an author page and hands over the "
+"username. Visitors are sent to the front page instead."
+msgstr ""
+"Этот адрес незаметно перенаправляет на страницу автора и выдаёт имя "
+"пользователя. Посетители вместо этого попадают на главную страницу."
+
+#: admin/settings.php:289
+msgid "Do not list users over the REST API to strangers"
+msgstr "Не показывать список пользователей через REST API посторонним"
+
+#: admin/settings.php:290
+msgid ""
+"Off by default: some themes and block patterns read that list, and breaking "
+"a site to hide a set of display names is rarely worth it."
+msgstr ""
+"По умолчанию выключено: некоторые темы и блочные паттерны читают этот "
+"список, и ломать сайт ради скрытия набора отображаемых имён обычно не стоит."
+
+#: admin/settings.php:294
+msgid "Switch XML-RPC off"
+msgstr "Выключить XML-RPC"
+
+#: admin/settings.php:295
+msgid ""
+"Off by default: the WordPress mobile apps, Jetpack and several publishing "
+"tools need it. If you use none of them, switching it off closes the one "
+"sign-in route that never sees this plugin."
+msgstr ""
+"По умолчанию выключено: оно нужно мобильным приложениям WordPress, Jetpack и"
+" нескольким инструментам публикации. Если вы ими не пользуетесь, отключение "
+"закрывает один путь входа, который не проходит через этот плагин."
+
+#: admin/settings.php:299
+msgid "Refuse the usernames below outright"
+msgstr "Отклонять указанные ниже имена пользователей сразу"
+
+#: admin/settings.php:300
+msgid ""
+"A name on this list that turns out to belong to a real administrator is "
+"always let through anyway — that is almost certainly your own account, and "
+"the list is not worth locking you out for."
+msgstr ""
+"Имя из этого списка, которое окажется реальным администратором, всё равно "
+"будет пропущено — скорее всего, это ваша собственная учётная запись, и из-за"
+" списка не стоит лишать вас доступа."
+
+#: admin/settings.php:302
+msgid "Usernames that never sign in here"
+msgstr "Имена пользователей, которые здесь никогда не входят"
+
+#: admin/settings.php:302
+msgid "One per line."
+msgstr "По одному в строке."
+
+#: admin/settings.php:305
+msgid "Countries"
+msgstr "Страны"
+
+#: admin/settings.php:311
+#, php-format
+msgid ""
+"Your server is telling WordPress the country for each request, through %1$s."
+" It says this request came from %2$s."
+msgstr ""
+"Ваш сервер передаёт WordPress страну для каждого запроса через %1$s. Для "
+"этого запроса указана страна %2$s."
+
+#: admin/settings.php:316
+msgid ""
+"Your server is not telling WordPress which country a request came from, so "
+"this cannot do anything yet. There is no address database in this plugin and"
+" no lookup service behind it: either something in front of WordPress — "
+"Cloudflare, a CDN, mod_geoip — works the country out, or nobody does."
+msgstr ""
+"Ваш сервер не сообщает WordPress, из какой страны пришёл запрос, так что "
+"пока это ничего не может сделать. В этом плагине нет базы адресов и нет "
+"сервиса поиска: либо что-то перед WordPress — Cloudflare, CDN, mod_geoip — "
+"определяет страну, либо никто."
+
+#: admin/settings.php:323
+msgid "Country rule"
+msgstr "Правило по странам"
+
+#: admin/settings.php:325
+msgid "Off"
+msgstr "Выкл."
+
+#: admin/settings.php:326
+msgid "Only the countries listed below may sign in"
+msgstr "Вход разрешён только из стран, перечисленных ниже"
+
+#: admin/settings.php:327
+msgid "The countries listed below may not sign in"
+msgstr "Вход из стран, перечисленных ниже, запрещён"
+
+#: admin/settings.php:332
+msgid "Country codes"
+msgstr "Коды стран"
+
+#: admin/settings.php:333
+msgid "Two letters each, for example DK. One per line or separated by commas."
+msgstr "По две буквы, например DK. По одному в строке или через запятую."
+
+#: admin/settings.php:337
+msgid ""
+"Worth knowing before you rely on this: a country header is only trustworthy "
+"when something in front of WordPress sets it and strips whatever the visitor"
+" sent. On a site that is not behind such a thing, anybody can claim any "
+"country. A request whose country is unknown is always let through, so that "
+"the day the header stops arriving, you can still sign in."
+msgstr ""
+"Важно знать, прежде чем полагаться на это: заголовок страны надёжен только "
+"тогда, когда его задаёт что-то перед WordPress и удаляет всё, что прислал "
+"посетитель. На сайте без такого слоя любой может указать любую страну. "
+"Запрос с неизвестной страной всегда пропускается, чтобы в тот день, когда "
+"заголовок перестанет приходить, вы всё ещё могли войти."
+
+#: admin/settings.php:340
+msgid "The journal"
+msgstr "Журнал"
+
+#: admin/settings.php:342
+msgid "Keep a journal of sign-in events"
+msgstr "Вести журнал событий входа"
+
+#: admin/settings.php:343
+msgid "Record successful sign-ins too"
+msgstr "Записывать и успешные входы"
+
+#: admin/settings.php:343
+msgid ""
+"Useful as a record of who signed in and when; it does make the journal "
+"longer."
+msgstr ""
+"Полезно как запись о том, кто и когда входил; но журнал станет длиннее."
+
+#: admin/settings.php:344
+msgid "Store the visitor&#8217;s address"
+msgstr "Сохранять адрес посетителя"
+
+#: admin/settings.php:344
+msgid ""
+"Switching this off leaves the counters working for the current request but "
+"empties the address column, so you can no longer see where attempts came "
+"from."
+msgstr ""
+"Если выключить это, счётчики для текущего запроса продолжат работать, но "
+"столбец адреса очистится, и вы больше не сможете видеть, откуда были "
+"попытки."
+
+#: admin/settings.php:345
+msgid "Delete entries after"
+msgstr "Удалять записи через"
+
+#: admin/settings.php:345
+msgid "days"
+msgstr "дней"
+
+#: admin/settings.php:365
+msgid "Roles that must use it"
+msgstr "Роли, для которых это обязательно"
+
+#: admin/settings.php:375
+msgid ""
+"Somebody in one of these roles who has not set it up is taken to their "
+"profile after signing in, not refused. Refusing would lock out every account"
+" the moment you ticked the box, including yours."
+msgstr ""
+"Пользователь с одной из этих ролей, который ещё не настроил это, после входа"
+" будет перенаправлен в свой профиль, а не отклонён. Отклонение заблокировало"
+" бы все учётные записи сразу после включения флажка, включая вашу."
+
+#: includes/attempts.php:62
+#, php-format
+msgid "This address is on your deny list (%s)."
+msgstr "Этот адрес есть в вашем списке запрета (%s)."
+
+#: includes/attempts.php:77
+#, php-format
+msgid "You listed %s as a name that never signs in to this site."
+msgstr "Вы указали %s как имя, которое никогда не входит на этот сайт."
+
+#: includes/attempts.php:99
+#, php-format
+msgid "%d minute left"
+msgid_plural "%d minutes left"
+msgstr[0] "Осталась %d минута"
+msgstr[1] "Осталось %d минут"
+msgstr[2] "Осталось %d минут"
+
+#: includes/attempts.php:105
+#, php-format
+msgid "<strong>Too many attempts.</strong> Try again in %d minute."
+msgid_plural "<strong>Too many attempts.</strong> Try again in %d minutes."
+msgstr[0] ""
+"<strong>Слишком много попыток.</strong> Попробуйте снова через %d минуту."
+msgstr[1] ""
+"<strong>Слишком много попыток.</strong> Попробуйте снова через %d минут."
+msgstr[2] ""
+"<strong>Слишком много попыток.</strong> Попробуйте снова через %d минут."
+
+#: includes/attempts.php:141
+msgid "<strong>Error:</strong> Sign-in is not available from here."
+msgstr "<strong>Ошибка:</strong> Вход с этого места недоступен."
+
+#: includes/attempts.php:206
+msgid "The username or the password was wrong."
+msgstr "Неверно указаны имя пользователя или пароль."
+
+#: includes/attempts.php:227
+#, php-format
+msgid "%1$d failed sign-ins from this address within %2$d minutes."
+msgstr "%1$d неудачных попыток входа с этого адреса за %2$d минут."
+
+#: includes/attempts.php:241
+#, php-format
+msgid ""
+"%1$d failed sign-ins from this address in %2$d minutes, so it is held out "
+"for %3$d minutes."
+msgstr ""
+"%1$d неудачных попыток входа с этого адреса за %2$d минут, поэтому он "
+"заблокирован на %3$d минут."
+
+#: includes/attempts.php:260
+#, php-format
+msgid ""
+"%1$d failed sign-ins for this username within %2$d minutes, from any "
+"address."
+msgstr ""
+"%1$d неудачных попыток входа для этого имени пользователя за %2$d минут с "
+"любого адреса."
+
+#: includes/attempts.php:274
+#, php-format
+msgid ""
+"%1$d failed sign-ins for this username in %2$d minutes, so it is held out "
+"for %3$d minutes."
+msgstr ""
+"%1$d неудачных попыток входа для этого имени пользователя за %2$d минут, "
+"поэтому он заблокирован на %3$d минут."
+
+#: includes/attempts.php:305
+msgid "Signed in successfully."
+msgstr "Вход выполнен успешно."
+
+#: includes/blocks.php:193
+msgid "You lifted this block by hand."
+msgstr "Вы сняли эту блокировку вручную."
+
+#: includes/geo.php:139
+#, php-format
+msgid ""
+"Sign-in is limited to the countries you listed, and this request looks like "
+"it came from %s."
+msgstr ""
+"Вход разрешён только из указанных вами стран, а этот запрос, похоже, пришёл "
+"из %s."
+
+#: includes/geo.php:146
+#, php-format
+msgid "You asked for sign-ins from %s to be refused."
+msgstr "Вы указали отклонять попытки входа из %s."
+
+#: includes/hardening.php:50
+msgid "<strong>Error:</strong> The username or password is not right."
+msgstr "<strong>Ошибка:</strong> Имя пользователя или пароль неверны."
+
+#: includes/hardening.php:106
+msgid ""
+"A password reset was asked for an account that does not exist. The visitor "
+"was shown the same screen a real account gets, so the form cannot be used to"
+" find out which accounts exist."
+msgstr ""
+"Запрос на сброс пароля был отправлен для несуществующей учётной записи. "
+"Посетителю показали тот же экран, что и для реальной учётной записи, поэтому"
+" форму нельзя использовать, чтобы определить, какие учётные записи "
+"существуют."
+
+#: includes/hardening.php:166
+msgid "Sorry, you are not allowed to list users."
+msgstr "Извините, у вас нет прав на просмотр списка пользователей."
+
+#: includes/integrations/antispam.php:82
+msgid ""
+"This address is currently held out by Login Guard for too many failed sign-"
+"ins."
+msgstr ""
+"Этот адрес сейчас заблокирован Login Guard из-за слишком большого числа "
+"неудачных попыток входа."
+
+#: includes/integrations/antispam.php:92
+#, php-format
+msgid "%1$d failed sign-ins from this address in the last %2$d minutes."
+msgstr "%1$d неудачных попыток входа с этого адреса за последние %2$d минут."
+
+#: includes/integrations/antispam.php:113
+msgid ""
+"Lynbro Anti-Spam is active and is scoring what gets posted to the sign-in "
+"form. Login Guard does not repeat that work: it handles the address, the "
+"attempt limits and two-factor, and passes Anti-Spam what it knows about "
+"failed sign-ins from each address."
+msgstr ""
+"Lynbro Anti-Spam активен и оценивает данные, отправляемые через форму входа."
+" Login Guard не дублирует эту работу: он обрабатывает адрес, лимиты попыток "
+"и двухфакторную аутентификацию, а в Anti-Spam передаёт то, что знает о "
+"неудачных попытках входа с каждого адреса."
+
+#: includes/integrations/antispam.php:115
+msgid ""
+"Lynbro Anti-Spam is installed but is not set to guard the sign-in form. "
+"Switching that on in its settings adds hidden-field and timing checks to "
+"what Login Guard already does."
+msgstr ""
+"Lynbro Anti-Spam установлен, но не настроен для защиты формы входа. "
+"Включение этой функции в его настройках добавляет проверки скрытого поля и "
+"времени к тому, что уже делает Login Guard."
+
+#: includes/log.php:65
+msgid "Sign-in failed"
+msgstr "Неудачный вход"
+
+#: includes/log.php:66
+msgid "Signed in"
+msgstr "Вход выполнен"
+
+#: includes/log.php:67
+msgid "Locked out"
+msgstr "Заблокировано"
+
+#: includes/log.php:68
+msgid "Sign-in refused"
+msgstr "Вход отклонён"
+
+#: includes/log.php:69
+msgid "Old login address visited"
+msgstr "Посещение старого адреса входа"
+
+#: includes/log.php:70
+msgid "Two-factor code rejected"
+msgstr "Код двухфакторной аутентификации отклонён"
+
+#: includes/log.php:71
+msgid "Two-factor code accepted"
+msgstr "Код двухфакторной аутентификации принят"
+
+#: includes/log.php:72
+msgid "Block lifted by you"
+msgstr "Блокировка снята вами"
+
+#: includes/log.php:73
+msgid "Login address changed"
+msgstr "Адрес входа изменён"
+
+#: includes/lynbro-core/lynbro-shell.php:56
+msgid "Our plugins"
+msgstr "Наши плагины"
+
+#: includes/lynbro-core/lynbro-shell.php:93
+#: includes/lynbro-core/lynbro-shell.php:314
+#: includes/lynbro-core/lynbro-shell.php:340
+msgid "Insufficient permissions."
+msgstr "Недостаточно прав."
+
+#: includes/lynbro-core/lynbro-shell.php:104
+msgid "Lynbro plugins"
+msgstr "Плагины Lynbro"
+
+#: includes/lynbro-core/lynbro-shell.php:105
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Щедрые, ориентированные на конфиденциальность плагины WordPress — сделаны в "
+"Дании. Бесплатная основа, без кредитов, ваши данные остаются на вашем сайте."
+
+#: includes/lynbro-core/lynbro-shell.php:110
+msgid "More from Lynbro"
+msgstr "Ещё от Lynbro"
+
+#: includes/lynbro-core/lynbro-shell.php:111
+msgid ""
+"Our growing suite of free, privacy-first plugins. Already-installed ones are"
+" marked."
+msgstr ""
+"Наш постоянно растущий набор бесплатных плагинов, ориентированных на "
+"конфиденциальность. Уже установленные отмечены."
+
+#: includes/lynbro-core/lynbro-shell.php:121
+msgid "Installed"
+msgstr "Установлен"
+
+#: includes/lynbro-core/lynbro-shell.php:123
+msgid "On WordPress.org"
+msgstr "На WordPress.org"
+
+#: includes/lynbro-core/lynbro-shell.php:125
+msgid "Coming soon"
+msgstr "Скоро появится"
+
+#: includes/lynbro-core/lynbro-shell.php:132
+msgid "Install"
+msgstr "Установить"
+
+#: includes/lynbro-core/lynbro-shell.php:134
+msgid "Learn more"
+msgstr "Узнать больше"
+
+#: includes/lynbro-core/lynbro-shell.php:142
+msgid "About Lynbro"
+msgstr "О Lynbro"
+
+#: includes/lynbro-core/lynbro-shell.php:143
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro создаёт по-настоящему бесплатные плагины WordPress, ориентированные "
+"на конфиденциальность, с щедрой бесплатной основой — без кредитов, без "
+"платных ограничений на самое необходимое, ваши данные остаются на вашем "
+"собственном сайте. Сделано в Дании."
+
+#: includes/lynbro-core/lynbro-shell.php:145
+msgid "Visit Lynbro"
+msgstr "Перейти на Lynbro"
+
+#: includes/lynbro-core/lynbro-shell.php:146
+msgid "Suggest a feature or report a bug"
+msgstr "Предложить функцию или сообщить об ошибке"
+
+#: includes/lynbro-core/lynbro-shell.php:148
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Обратная связь откроет нашу публичную дорожную карту на plugins.lynbro.dk в "
+"новой вкладке — с вашего сайта ничего не отправляется."
+
+#: includes/lynbro-core/lynbro-shell.php:201
+msgid "Tools"
+msgstr "Инструменты"
+
+#: includes/lynbro-core/lynbro-shell.php:202
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Экспортируйте настройки этого плагина в JSON-резервную копию или сбросьте их"
+" до значений по умолчанию. 100% локально — с вашего сайта ничего не уходит."
+
+#: includes/lynbro-core/lynbro-shell.php:208
+msgid "Export settings (JSON)"
+msgstr "Экспорт настроек (JSON)"
+
+#: includes/lynbro-core/lynbro-shell.php:214
+msgid "Reset to defaults"
+msgstr "Сбросить до значений по умолчанию"
+
+#: includes/options.php:170
+msgid "Enter an address for the login page."
+msgstr "Введите адрес для страницы входа."
+
+#: includes/options.php:173
+msgid ""
+"Use at least three characters — a one-letter address is guessed in seconds."
+msgstr ""
+"Используйте не менее трёх символов — адрес из одной буквы подбирается за "
+"секунды."
+
+#: includes/options.php:176
+msgid "That address is too long. Keep it under 64 characters."
+msgstr "Этот адрес слишком длинный. Оставьте его короче 64 символов."
+
+#: includes/options.php:179
+msgid ""
+"Use lower-case letters, numbers and hyphens only, and do not start or end "
+"with a hyphen."
+msgstr ""
+"Используйте только строчные буквы, цифры и дефисы, и не начинайте и не "
+"заканчивайте дефисом."
+
+#: includes/options.php:183
+#, php-format
+msgid ""
+"%s is reserved by WordPress. Pick a different address, or the login page "
+"will be a 404."
+msgstr ""
+"%s зарезервирован WordPress. Выберите другой адрес, иначе страница входа "
+"будет отдавать 404."
+
+#: includes/options.php:217
+#, php-format
+msgid ""
+"You already have a page or post at /%s/. The login page would never be "
+"reached."
+msgstr ""
+"У вас уже есть страница или запись по адресу /%s/. Страница входа туда "
+"никогда не попадёт."
+
+#: includes/options.php:222
+#, php-format
+msgid "A category or tag already uses /%s/. Pick a different address."
+msgstr "Категория или метка уже использует /%s/. Выберите другой адрес."
+
+#: includes/options.php:361
+#, php-format
+msgid ""
+"Refusing blocked usernames was left switched off: your own account is called"
+" %s, and turning it on would lock you out at the next sign-in. Rename the "
+"account first, or take that name off the list."
+msgstr ""
+"Запрет заблокированных имён пользователей оставили выключенным: ваша учётная"
+" запись называется %s, и включение этой функции заблокирует вам вход при "
+"следующей авторизации. Сначала переименуйте учётную запись или уберите это "
+"имя из списка."
+
+#: includes/recovery.php:87
+#, php-format
+msgid "The sign-in address is now %s. wp-login.php no longer shows the form."
+msgstr "Адрес входа теперь %s. wp-login.php больше не показывает форму."
+
+#: includes/recovery.php:88
+msgid "The sign-in address is back to wp-login.php."
+msgstr "Адрес входа снова wp-login.php."
+
+#: includes/recovery.php:115
+#, php-format
+msgid "[%s] The sign-in address has changed"
+msgstr "[%s] Изменён адрес входа"
+
+#: includes/recovery.php:119
+msgid ""
+"The WordPress sign-in page on this site has been moved. From now on it "
+"answers here:"
+msgstr ""
+"Страница входа WordPress на этом сайте была перемещена. Теперь она доступна "
+"здесь:"
+
+#: includes/recovery.php:123
+msgid "Save this address. wp-login.php no longer shows the sign-in form."
+msgstr "Сохраните этот адрес. wp-login.php больше не показывает форму входа."
+
+#: includes/recovery.php:125
+msgid ""
+"If you ever cannot get in, add this one line to wp-config.php and the sign-"
+"in page goes back to where WordPress put it. No settings are lost:"
+msgstr ""
+"Если вы когда-нибудь не сможете войти, добавьте эту одну строку в wp-"
+"config.php, и страница входа вернётся на место, заданное WordPress. "
+"Настройки при этом не потеряются:"
+
+#: includes/recovery.php:129
+msgid ""
+"The WordPress sign-in page on this site is no longer hidden. It answers at "
+"its usual address again:"
+msgstr ""
+"Страница входа WordPress на этом сайте больше не скрыта. Теперь она снова "
+"доступна по обычному адресу:"
+
+#: includes/recovery.php:134
+msgid ""
+"This message was sent by Lynbro Login Guard, from your own site. Nothing was"
+" sent anywhere else. You can switch these messages off in the plugin "
+"settings."
+msgstr ""
+"Это сообщение отправлено Lynbro Login Guard с вашего собственного сайта. "
+"Ничего никуда больше не отправлялось. Вы можете отключить эти сообщения в "
+"настройках плагина."
+
+#: includes/slug.php:369
+msgid ""
+"Something asked for wp-login.php, which is no longer the sign-in address. "
+"Further visits from this address are not recorded for an hour."
+msgstr ""
+"Кто-то запросил wp-login.php, который больше не является адресом входа. "
+"Дальнейшие обращения с этого адреса не записываются в течение часа."
+
+#: includes/twofactor.php:170
+msgid "Code from your authenticator app"
+msgstr "Код из приложения-аутентификатора"
+
+#: includes/twofactor.php:176
+msgid ""
+"Six digits from the app. If you cannot reach it, type one of your recovery "
+"codes instead — each one works once."
+msgstr ""
+"Шесть цифр из приложения. Если вы не можете к нему получить доступ, введите "
+"один из кодов восстановления — каждый действует один раз."
+
+#: includes/twofactor.php:180
+msgid "Continue"
+msgstr "Продолжить"
+
+#: includes/twofactor.php:186
+#, php-format
+msgid "&larr; Go to %s"
+msgstr "&larr; Перейти к %s"
+
+#: includes/twofactor.php:229
+msgid ""
+"The password was right but the two-factor code was not. The code may simply "
+"be stale — they last thirty seconds."
+msgstr ""
+"Пароль был правильным, но код двухфакторной проверки — нет. Возможно, код "
+"уже устарел — он действует тридцать секунд."
+
+#: includes/twofactor.php:235
+msgid "Wrong code."
+msgstr "Неверный код."
+
+#: includes/twofactor.php:237
+msgid ""
+"<strong>Error:</strong> That code did not work. Codes change every thirty "
+"seconds — try the current one."
+msgstr ""
+"<strong>Ошибка:</strong> Этот код не подошёл. Коды меняются каждые тридцать "
+"секунд — попробуйте текущий."
+
+#: includes/twofactor.php:252
+msgid "Signed in with a recovery code, which has now been used up."
+msgstr "Вход выполнен с кодом восстановления, который теперь уже использован."
+
+#: includes/twofactor.php:253
+msgid "Signed in with a code from the authenticator app."
+msgstr "Вход выполнен с кодом из приложения-аутентификатора."
+
+#: includes/twofactor.php:384
+msgid ""
+"This account uses two-factor sign-in, which XML-RPC cannot ask for. Use an "
+"application password instead."
+msgstr ""
+"Для этой учётной записи используется двухфакторный вход, а XML-RPC не может "
+"его запросить. Используйте вместо этого пароль приложения."
+
+#: includes/twofactor.php:439
+#, php-format
+msgid "Two-factor sign-in was switched off for this account by %s."
+msgstr ""
+"Двухфакторный вход для этой учётной записи был отключён пользователем %s."
+
+#: includes/twofactor.php:442
+msgid "Two-factor sign-in was switched off for this account."
+msgstr "Двухфакторный вход для этой учётной записи был отключён."
+
+#. Plugin Name of the plugin
+#: lynbro-login-guard.php
+msgid "Lynbro Login Guard"
+msgstr "Lynbro Login Guard"
+
+#. Plugin URI of the plugin
+#: lynbro-login-guard.php
+msgid "https://plugins.lynbro.dk/lynbro-login-guard"
+msgstr "https://plugins.lynbro.dk/lynbro-login-guard"
+
+#. Description of the plugin
+#: lynbro-login-guard.php
+msgid ""
+"Move wp-login.php to an address you choose, limit failed sign-ins and add "
+"app-based two-factor. Everything runs on your own server, every block says "
+"why, and one line in wp-config.php always gets you back in."
+msgstr ""
+"Переместите wp-login.php на выбранный вами адрес, ограничьте число неудачных"
+" входов и добавьте двухфакторную аутентификацию через приложение. Всё "
+"работает на вашем сервере, каждая блокировка объясняется, а одна строка в "
+"wp-config.php всегда позволяет вернуть доступ."
+
+#. Author of the plugin
+#: lynbro-login-guard.php
+msgid "Lynbro"
+msgstr "Lynbro"
+
+#. Author URI of the plugin
+#: lynbro-login-guard.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+msgid "Moving over from WPS Hide Login"
+msgstr "Переход с WPS Hide Login"
+
+msgid ""
+"WPS Hide Login keeps your sign-in page at %s. Use the same address here, and"
+" nobody who signs in will notice the change. Nothing of WPS Hide Login is "
+"changed; deactivate it afterwards."
+msgstr ""
+"WPS Hide Login оставляет страницу входа по адресу %s. Используйте здесь тот "
+"же адрес, и никто, кто входит в систему, не заметит изменения. Ничего в WPS "
+"Hide Login не меняется; затем деактивируйте его."
+
+msgid "Use this address"
+msgstr "Использовать этот адрес"
+
+msgid ""
+"Done: the sign-in page answers at %s, as before. Now deactivate WPS Hide "
+"Login under Plugins."
+msgstr ""
+"Готово: страница входа отвечает по адресу %s, как и раньше. Теперь "
+"деактивируйте WPS Hide Login в разделе «Плагины»."
+
+msgid ""
+"This site is behind Cloudflare, so every visitor reaches it from a "
+"Cloudflare address. Until you choose Cloudflare under Settings → \"Where a "
+"visitor's address comes from\", one bot hitting the limit locks out "
+"everybody who shares that edge."
+msgstr ""
+"Этот сайт находится за Cloudflare, поэтому каждый посетитель обращается к "
+"нему с адреса Cloudflare. Пока вы не выберете Cloudflare в разделе Настройки"
+" → \"Откуда берется адрес посетителя\", один бот, достигший лимита, "
+"блокирует всех, кто использует тот же edge-узел."
+
+msgid ""
+"Requests reach WordPress from %s, a private address — usually a proxy or "
+"load balancer in front of the site. If that is so, name it under Settings → "
+"\"Your proxy\"; otherwise all visitors share one limit."
+msgstr ""
+"Запросы достигают WordPress с адреса %s, частного адреса — обычно это прокси"
+" или балансировщик нагрузки перед сайтом. Если это так, укажите его в "
+"разделе Настройки → \"Ваш прокси\"; иначе все посетители будут иметь один "
+"лимит."
+
+msgid ""
+"WPS Hide Login is active as well. Two plugins moving the same page take "
+"turns answering it — deactivate WPS Hide Login once you have copied its "
+"address here."
+msgstr ""
+"WPS Hide Login тоже активен. Два плагина, которые управляют одной и той же "
+"страницей, по очереди отвечают на неё — деактивируйте WPS Hide Login после "
+"того, как скопируете его адрес сюда."
+
+msgid ""
+"Your role has to use two-factor sign-in, so it stays on. Lost the phone? "
+"Sign in with a recovery code and set it up again, or ask another "
+"administrator to switch it off for you."
+msgstr ""
+"Для вашей роли обязательно использование двухфакторного входа, поэтому он "
+"остаётся включённым. Потеряли телефон? Войдите с помощью кода восстановления"
+" и настройте его снова либо попросите другого администратора отключить его "
+"для вас."
+
+msgid "Take the \"Log in\" and \"Register\" links off public pages for visitors"
+msgstr ""
+"Уберите ссылки \"Войти\" и \"Регистрация\" с общедоступных страниц для "
+"посетителей"
+
+msgid ""
+"Those links point at the new address, so anyone hovering over them reads it."
+" Leave this off if visitors sign in from your pages — a shop's My account "
+"page, \"log in to reply\" under comments."
+msgstr ""
+"Эти ссылки ведут на новый адрес, поэтому любой, кто наведёт на них курсор, "
+"увидит его. Оставьте эту опцию выключенной, если посетители входят с ваших "
+"страниц — страница \"Мой аккаунт\" в магазине, \"войдите, чтобы ответить\" "
+"под комментариями."
+
+msgid "Where a visitor's address comes from"
+msgstr "Откуда берется адрес посетителя"
+
+msgid "The connection itself (most sites)"
+msgstr "Само соединение (большинство сайтов)"
+
+msgid "Cloudflare"
+msgstr "Cloudflare"
+
+msgid "Your proxy or load balancer"
+msgstr "Ваш прокси или балансировщик нагрузки"
+
+msgid "Nothing a visitor sends can change it, which is why it is the default."
+msgstr ""
+"Ничто из отправленного посетителем не может это изменить, поэтому это "
+"значение по умолчанию."
+
+msgid ""
+"Reads CF-Connecting-IP, but only when the request really came from "
+"Cloudflare's own network. From anywhere else the header is ignored."
+msgstr ""
+"Читает CF-Connecting-IP, но только если запрос действительно пришел из "
+"собственной сети Cloudflare. Из любого другого места заголовок игнорируется."
+
+msgid ""
+"Reads the header below, but only when the request came from one of the proxy"
+" addresses below."
+msgstr ""
+"Читает заголовок ниже, но только если запрос пришел с одного из адресов "
+"прокси ниже."
+
+msgid "Your proxy"
+msgstr "Ваш прокси"
+
+msgid ""
+"One address or CIDR range per line — the machines in front of this site, "
+"never a visitor."
+msgstr ""
+"Один адрес или диапазон CIDR на строку — машины перед этим сайтом, никогда "
+"не посетитель."
+
+msgid "Header your proxy sets:"
+msgstr "Заголовок, который устанавливает ваш прокси:"
+
+msgid ""
+"This page reached your server from %1$s; the plugin counts you as %2$s."
+msgstr ""
+"Эта страница достигла вашего сервера с %1$s; плагин считает вас как %2$s."
+
+msgid "WPS Hide Login has no address stored on this site."
+msgstr "WPS Hide Login не имеет сохраненного адреса на этом сайте."
+
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Остальная часть набора. То, что уже есть на этом сайте, отмечено; ничего не "
+"устанавливается без вашего запроса."
+
+msgid "Active"
+msgstr "Активен"
+
+msgid "Activate"
+msgstr "Активировать"
+
+msgid "Install now"
+msgstr "Установить сейчас"
+
+msgid "View on WordPress.org"
+msgstr "Посмотреть на WordPress.org"
+
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Общие компоненты Lynbro v%1$s, предоставлены %2$s (новейшая из %3$d версий "
+"на этом сайте)."
+
+msgid "Reset all settings to defaults?"
+msgstr "Сбросить все настройки к значениям по умолчанию?"
+
+msgid ""
+"A forwarded address is only read from a proxy you name. Add your proxy's "
+"address under \"Your proxy\" and choose that option again."
+msgstr ""
+"Переданный адрес читается только от указанного вами прокси. Добавьте адрес "
+"вашего прокси в разделе \"Ваш прокси\" и снова выберите этот вариант."
+
+msgid "Is %s doing its job?"
+msgstr "Работает ли %s как надо?"
+
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Вы используете его уже пару недель. Если он вам подходит, короткий отзыв на "
+"WordPress.org поможет другим владельцам сайтов — любые, в том числе "
+"критические."
+
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Вы используете его уже пару недель. Если всё устраивает — или чего-то не "
+"хватает — расскажите нам на нашем публичном роадмапе. Так мы решаем, что "
+"делать дальше."
+
+msgid "Write a review"
+msgstr "Оставить отзыв"
+
+msgid "(opens in a new tab)"
+msgstr "(откроется в новой вкладке)"
+
+msgid "Share feedback"
+msgstr "Оставить отзыв"
+
+msgid "Maybe later"
+msgstr "Может быть, позже"
+
+msgid "Don't ask again"
+msgstr "Больше не спрашивать"
+
+msgid "Something not working? Ask for help"
+msgstr "Что-то не работает? Обратитесь за помощью"
+
+msgid "WooCommerce is active"
+msgstr "WooCommerce активен"
+
+msgid "a form plugin is active"
+msgstr "Плагин формы активен"
+
+msgid "the site is set up for Denmark"
+msgstr "Сайт настроен для Дании"
+
+msgid "comments are open"
+msgstr "Комментарии открыты"
+
+msgid "tracking tags are active"
+msgstr "Трекинговые теги активны"
+
+msgid "visitors can create accounts"
+msgstr "Посетители могут создавать аккаунты"
+
+msgid "Suggested because %l."
+msgstr "Рекомендуется, потому что %l."
+
+msgid "Suggested for this site"
+msgstr "Рекомендуется для этого сайта"
+
+msgid "Hide suggestions"
+msgstr "Скрыть рекомендации"
+
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Другие плагины Lynbro, подходящие для этого сайта. Ничего не "
+"устанавливается, пока вы не нажмёте."
+
+msgid "All Lynbro plugins"
+msgstr "Все плагины Lynbro"
+
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Выбрано на основе того, что уже используется на этом сайте — читается только"
+" здесь, ничего никуда не отправляется."
+
+msgid "Image Optimizer"
+msgstr "Оптимизация изображений"
+
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Конвертация в WebP и AVIF, автоматическое уменьшение больших изображений и "
+"ленивую загрузку — всё на вашем сервере."
+
+msgid "AI Studio"
+msgstr "AI Студия"
+
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Пишите и иллюстрируйте записи с помощью ИИ на вашем собственном OpenAI-ключе"
+" — по себестоимости, без посредников."
+
+msgid "Analytics"
+msgstr "Аналитика"
+
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Самостоятельная аналитика без cookie с воронками. Данные посетителей не "
+"покидают вашу базу данных."
+
+msgid "Tags"
+msgstr "Теги"
+
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel и другие — без кода, каждый тег "
+"ждёт согласия."
+
+msgid "Forms"
+msgstr "Формы"
+
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Формы с бесплатным и неограниченным хранением заявок, проверкой условий на "
+"сервере и подписанными вебхуками."
+
+msgid "Verify"
+msgstr "Проверка"
+
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Обнаружение ошибок в e-mail и номерах телефонов, подтверждение кодом по "
+"e-mail или SMS."
+
+msgid "Cache"
+msgstr "Кэш"
+
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Надёжная очистка кэша nginx FastCGI и Redis-объектов с проверкой каждого "
+"удаления."
+
+msgid "Translate"
+msgstr "Перевод"
+
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Многоязычный сайт с машинным переводом на вашем OpenAI-ключе — без "
+"тарификации и оплаты за слова."
+
+msgid "Shield"
+msgstr "Защита"
+
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Заголовки безопасности, HTTPS с HSTS, небольшой файервол от атак и "
+"необходимые настройки усиления."
+
+msgid "Anti-Spam"
+msgstr "Антиспам"
+
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Проверка спама на вашем сервере. Без аккаунта и подписки, каждая блокировка "
+"объяснена — и ни одно сообщение не теряется."
+
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Перенос wp-login.php, ограничение неудачных входов и двухфакторная "
+"аутентификация через приложение — с тремя способами восстановления."
+
+msgid "Cookie Consent"
+msgstr "Согласие на cookie"
+
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"Баннер для согласия по GDPR и ePrivacy с Consent Mode v2, равнозначной "
+"кнопкой «Отклонить» и 35 языками."
+
+msgid "Activity Log"
+msgstr "Журнал активности"
+
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Кто, что, когда и откуда — записывается на вашем сервере, доступно для "
+"поиска, экспорта и удаления по расписанию."
+
+msgid "Data Retention"
+msgstr "Хранение данных"
+
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Найдите, где в базе хранятся персональные данные, и удаляйте их по "
+"расписанию — с пробным запуском перед каждым удалением."
+
+msgid "Accessibility"
+msgstr "Доступность"
+
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Проверьте каждую страницу на соответствие WCAG 2.2 AA и исправьте то, что "
+"можно безопасно исправить. Без оверлеев и ограничений по страницам."
+
+msgid "SEO"
+msgstr "SEO"
+
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Простое SEO с бесплатной схемой LocalBusiness, картами сайта и соцкартами. "
+"Никаких внешних соединений."
+
+msgid "SMTP Mailer"
+msgstr "SMTP-почта"
+
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"Почта WordPress через ваш SMTP-сервер — с журналом писем, повторной "
+"отправкой, резервным соединением и уведомлениями об ошибках."
+
+msgid "Social Feed"
+msgstr "Лента из соцсетей"
+
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr "Лента Instagram на вашем сайте без хранения Meta-токена в WordPress."
+
+msgid "Reviews Cache"
+msgstr "Кэш отзывов"
+
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Показывайте отзывы Google без размещения API-ключа в WordPress."
+
+msgid "Links"
+msgstr "Ссылки"
+
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Находите битые ссылки и управляйте редиректами на вашем сервере, с "
+"объяснением каждой причины."
+
+msgid "Danadresse Autofill"
+msgstr "Автозаполнение Danadresse"
+
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Автозаполнение и проверка датских адресов для WooCommerce, WPForms, Gravity,"
+" Fluent, Formidable и EDD."
+
+msgid "Soge Lookup"
+msgstr "Soge Lookup"
+
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Поиск датских транспортных средств (DMR) и компаний (CVR) по номеру, VIN или"
+" CVR."
+
+msgid "CVR Checkout"
+msgstr "CVR Checkout"
+
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Датская B2B-оплата для WooCommerce: автозаполнение компании по CVR, проверка"
+" CVR/EU-VAT (VIES) и поле EAN/GLN."
+
+msgid "Danish Shipping"
+msgstr "Датская доставка"
+
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Бесплатный выбор пункта выдачи для PostNord и GLS Denmark на странице "
+"оформления WooCommerce, а также удобные способы доставки."
+
+msgid "API Auth"
+msgstr "API-аутентификация"
+
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokens для REST API с возможностью отзыва, поддержкой областей "
+"доступа и журналом отказов."
+
+msgid "You do not have permission to change these settings."
+msgstr "У вас нет разрешения на изменение этих настроек."
+
+msgid ""
+"That address is already taken on some sites, so the sign-in page would be a "
+"404 there: %s"
+msgstr ""
+"Этот адрес уже используется на некоторых сайтах, поэтому страница входа там "
+"будет возвращать ошибку 404: %s"
+
+msgid "Settings saved for every site that follows the network."
+msgstr "Настройки сохранены для всех сайтов, следующих настройкам сети."
+
+msgid ""
+"This site follows the network's Login Guard settings. They protect every "
+"site of the network, including sites added later."
+msgstr ""
+"Этот сайт использует настройки Login Guard для сети. Они защищают все сайты "
+"сети, включая добавленные позже."
+
+msgid "This site has its own Login Guard settings instead of the network's."
+msgstr ""
+"На этом сайте используются собственные настройки Login Guard, а не настройки"
+" сети."
+
+msgid "Open the network settings"
+msgstr "Открыть настройки сети"
+
+msgid "Give this site its own settings"
+msgstr "Настроить отдельные параметры для этого сайта"
+
+msgid "Follow the network settings again"
+msgstr "Снова использовать настройки сети"
+
+msgid "Login Guard settings for the network"
+msgstr "Настройки Login Guard для сети"
+
+msgid ""
+"These settings protect every site of the network that has no settings of its"
+" own — including sites created later."
+msgstr ""
+"Эти настройки защищают все сайты сети, у которых нет собственных настроек, "
+"включая созданные позже."
+
+msgid "Show events"
+msgstr "Показать события"

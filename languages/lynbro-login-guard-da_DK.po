@@ -1,0 +1,2083 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the lynbro-login-guard 0.1.0 package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: lynbro-login-guard 0.1.0\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-11-18 05:49+0100\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: admin/dashboard.php:21 admin/log-page.php:22 admin/settings.php:137
+msgid "You do not have permission to view this page."
+msgstr "Du har ikke tilladelse til at se denne side."
+
+#: admin/dashboard.php:32 admin/menu.php:19 admin/menu.php:20
+#: admin/network.php:26 admin/network.php:27
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Loginbeskyttelse"
+
+#: admin/dashboard.php:42
+msgid "Your sign-in address"
+msgstr "Din login-adresse"
+
+#: admin/dashboard.php:45
+msgid "Bookmark it. This is the only address that shows the sign-in form."
+msgstr "Bogmærk den. Det er den eneste adresse, der viser loginformularen."
+
+#: admin/dashboard.php:50
+msgid "If you ever cannot get in"
+msgstr "Hvis du nogensinde ikke kan komme ind"
+
+#: admin/dashboard.php:52
+msgid ""
+"Add this one line to wp-config.php. Every guard in this plugin switches off, "
+"the sign-in page goes back to where WordPress put it, and not one setting is "
+"lost. Take the line out again when you are back in."
+msgstr ""
+"Tilføj denne ene linje til wp-config.php. Alle beskyttelser i dette plugin "
+"slås fra, login-siden går tilbage til den placering, som WordPress har sat "
+"den til, og ingen indstillinger går tabt. Fjern linjen igen, når du er inde."
+
+#: admin/dashboard.php:59
+#, php-format
+msgid "On this install that file is at %s."
+msgstr "På denne installation ligger filen på %s."
+
+#: admin/dashboard.php:65
+msgid ""
+"With WP-CLI: wp lynbro-login-guard url prints the address, and wp lynbro-"
+"login-guard off puts the page back."
+msgstr ""
+"Med WP-CLI: wp lynbro-login-guard url viser adressen, og wp lynbro-login-"
+"guard off sætter siden tilbage."
+
+#: admin/dashboard.php:72
+#, php-format
+msgid ""
+"Whenever the address changes, it is also e-mailed to %s from your own site."
+msgstr ""
+"Når adressen ændres, bliver den også sendt via e-mail til %s fra dit eget "
+"site."
+
+#: admin/dashboard.php:81
+msgid "The last seven days"
+msgstr "De sidste syv dage"
+
+#: admin/dashboard.php:83
+msgid ""
+"Nothing to report yet. Once anything is refused or held out, it shows up "
+"here and in the journal, with the reason."
+msgstr ""
+"Intet at rapportere endnu. Når noget afvises eller holdes ude, vises det her "
+"og i journalen med årsagen."
+
+#: admin/dashboard.php:95
+msgid "Open the journal"
+msgstr "Åbn journalen"
+
+#: admin/dashboard.php:102
+msgid "Currently held out"
+msgstr "Aktuelt holdt ude"
+
+#: admin/dashboard.php:104
+msgid ""
+"Nobody. Every lockout ends on its own; this list is only what has not run "
+"out yet."
+msgstr ""
+"Ingen. Hver spærring ophører af sig selv; denne liste viser kun det, der "
+"endnu ikke er udløbet."
+
+#: admin/dashboard.php:109
+msgid "Address or username"
+msgstr "Adresse eller brugernavn"
+
+#: admin/dashboard.php:110 admin/log-page.php:87
+msgid "Why"
+msgstr "Hvorfor"
+
+#: admin/dashboard.php:111
+msgid "Ends in"
+msgstr "Udløber om"
+
+#: admin/dashboard.php:124
+msgid "username"
+msgstr "brugernavn"
+
+#: admin/dashboard.php:125
+msgid "address"
+msgstr "adresse"
+
+#: admin/dashboard.php:132
+#, php-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d minut"
+msgstr[1] "%d minutter"
+
+#: admin/dashboard.php:140
+msgid "Let them back in"
+msgstr "Lad dem komme ind igen"
+
+#: admin/dashboard.php:181 admin/profile.php:32 admin/settings.php:281
+#: includes/twofactor.php:175
+msgid "Two-factor sign-in"
+msgstr "To-faktor-login"
+
+#: admin/dashboard.php:187
+#, php-format
+msgid ""
+"Required for: %s. Accounts in those roles are taken to their profile to set "
+"it up, not refused — refusing would lock out everybody the moment you "
+"switched it on."
+msgstr ""
+"Påkrævet for: %s. Konti i disse roller føres til deres profil for at sætte "
+"det op, ikke afvises – afvisning ville låse alle ude i det øjeblik, du slog "
+"det til."
+
+#: admin/dashboard.php:193
+msgid ""
+"Offered to everybody, required of nobody. Each person turns it on from their "
+"own profile."
+msgstr ""
+"Tilbydes til alle, kræves af ingen. Hver person slår det til fra sin egen "
+"profil."
+
+#: admin/dashboard.php:197
+msgid "Nobody has set it up yet."
+msgstr "Ingen har sat det op endnu."
+
+#: admin/dashboard.php:207
+#, php-format
+msgid "Set up by: %s"
+msgstr "Sat op af: %s"
+
+#: admin/dashboard.php:215
+msgid "Set up your own"
+msgstr "Sæt dit eget op"
+
+#: admin/dashboard.php:239 admin/dashboard.php:298 admin/log-page.php:206
+msgid "You do not have permission to do that."
+msgstr "Du har ikke tilladelse til at gøre det."
+
+#: admin/dashboard.php:251 admin/log-page.php:218
+#, php-format
+msgid ""
+"%s can sign in again, and the failures that caused the block have been "
+"forgotten."
+msgstr ""
+"%s kan logge ind igen, og de fejl, der forårsagede blokeringen, er glemt."
+
+#: admin/dashboard.php:271
+msgid "Moving over from WPS Hide Login"
+msgstr "Flytter over fra WPS Hide Login"
+
+#: admin/dashboard.php:276
+#, php-format
+msgid ""
+"WPS Hide Login keeps your sign-in page at %s. Use the same address here, and "
+"nobody who signs in will notice the change. Nothing of WPS Hide Login is "
+"changed; deactivate it afterwards."
+msgstr ""
+"WPS Hide Login holder din login-side på %s. Brug den samme adresse her, så "
+"bemærker ingen, der logger ind, ændringen. Der ændres ikke noget i WPS Hide "
+"Login; deaktiver det bagefter."
+
+#: admin/dashboard.php:284
+msgid "Use this address"
+msgstr "Brug denne adresse"
+
+#: admin/dashboard.php:310
+#, php-format
+msgid ""
+"Done: the sign-in page answers at %s, as before. Now deactivate WPS Hide "
+"Login under Plugins."
+msgstr ""
+"Færdig: login-siden svarer på %s, som før. Deaktiver nu WPS Hide Login under "
+"Plugins."
+
+#: admin/log-page.php:39
+msgid "What was stopped"
+msgstr "Hvad der blev stoppet"
+
+#: admin/log-page.php:39
+msgid "Everything"
+msgstr "Alt"
+
+#: admin/log-page.php:44 admin/menu.php:38 admin/menu.php:39
+msgid "Login Guard journal"
+msgstr "Login Guard-journal"
+
+#: admin/log-page.php:52
+msgid "Show events"
+msgstr "Vis hændelser"
+
+#: admin/log-page.php:61
+msgid "Address, username or reason"
+msgstr "Adresse, brugernavn eller årsag"
+
+#: admin/log-page.php:62
+msgid "Filter"
+msgstr "Filtrer"
+
+#: admin/log-page.php:69
+msgid "Export the journal (CSV)"
+msgstr "Eksportér journalen (CSV)"
+
+#: admin/log-page.php:72
+msgid "Delete every entry in the journal?"
+msgstr "Slet hver post i journalen?"
+
+#: admin/log-page.php:73
+msgid "Empty the journal"
+msgstr "Tøm journalen"
+
+#: admin/log-page.php:79
+msgid ""
+"Nothing here. Either nothing has happened yet, or the filter above is hiding "
+"it."
+msgstr ""
+"Intet her. Enten er der ikke sket noget endnu, eller også skjuler filteret "
+"ovenfor det."
+
+#: admin/log-page.php:84
+msgid "When"
+msgstr "Hvornår"
+
+#: admin/log-page.php:85
+msgid "What happened"
+msgstr "Hvad der skete"
+
+#: admin/log-page.php:86
+msgid "Who"
+msgstr "Hvem"
+
+#: admin/log-page.php:164
+msgid "Let this address back in"
+msgstr "Tillad denne adresse igen"
+
+#: admin/log-page.php:167
+msgid "Let this username back in"
+msgstr "Tillad dette brugernavn igen"
+
+#: admin/log-page.php:170
+msgid "Never limit this address"
+msgstr "Begræns aldrig denne adresse"
+
+#: admin/log-page.php:229
+#, php-format
+msgid ""
+"%s is on the allow list now and will never be limited. You can take it off "
+"again in the settings."
+msgstr ""
+"%s er nu på tilladelseslisten og vil aldrig blive begrænset. Du kan fjerne "
+"den igen i indstillingerne."
+
+#: admin/log-page.php:237
+msgid ""
+"The journal is empty. Lockouts that were already running are unaffected."
+msgstr ""
+"Journalen er tom. Låseblokeringer, der allerede var i gang, påvirkes ikke."
+
+#: admin/menu.php:28 admin/menu.php:29 admin/settings.php:144
+msgid "Login Guard settings"
+msgstr "Login Guard-indstillinger"
+
+#: admin/menu.php:56
+msgid "Overview"
+msgstr "Oversigt"
+
+#: admin/menu.php:57 lynbro-login-guard.php:169
+msgid "Settings"
+msgstr "Indstillinger"
+
+#: admin/menu.php:58
+msgid "Journal"
+msgstr "Journal"
+
+#: admin/menu.php:171
+#, php-format
+msgid ""
+"Every guard is switched off, because %s is in your wp-config.php. Your "
+"settings are untouched — take that line out and they come straight back."
+msgstr ""
+"Alle beskyttelser er slået fra, fordi %s er i din wp-config.php. Dine "
+"indstillinger er uændrede – fjern den linje, og de er straks tilbage."
+
+#: admin/menu.php:182
+#, php-format
+msgid "The sign-in page answers at %s. wp-login.php does not show the form."
+msgstr "Log-in-siden svarer på %s. wp-login.php viser ikke formularen."
+
+#: admin/menu.php:187
+#, php-format
+msgid ""
+"The sign-in page is at its usual address, %s. Moving it is switched off."
+msgstr "Log-in-siden er på sin sædvanlige adresse, %s. Flytning er slået fra."
+
+#: admin/menu.php:195
+#, php-format
+msgid ""
+"After %1$d failed sign-ins from one address within %2$d minutes, that "
+"address waits %3$d minutes."
+msgstr ""
+"Efter %1$d mislykkede logins fra én adresse inden for %2$d minutter, venter "
+"den adresse %3$d minutter."
+
+#: admin/menu.php:203
+msgid ""
+"Failed sign-ins are not being limited. Anyone can guess passwords as fast as "
+"your server will answer."
+msgstr ""
+"Mislykkede logins bliver ikke begrænset. Alle kan gætte adgangskoder så "
+"hurtigt, som din server svarer."
+
+#: admin/menu.php:210
+msgid ""
+"This site is behind Cloudflare, so every visitor reaches it from a "
+"Cloudflare address. Until you choose Cloudflare under Settings → \"Where a "
+"visitor's address comes from\", one bot hitting the limit locks out "
+"everybody who shares that edge."
+msgstr ""
+"Dette websted er bag Cloudflare, så hver besøgende når det fra en Cloudflare-"
+"adresse. Indtil du vælger Cloudflare under Indstillinger → \"Hvor en "
+"besøgendes adresse kommer fra\", vil én bot, der rammer grænsen, låse alle "
+"ude, som deler den edge."
+
+#: admin/menu.php:216
+#, php-format
+msgid ""
+"Requests reach WordPress from %s, a private address — usually a proxy or "
+"load balancer in front of the site. If that is so, name it under Settings → "
+"\"Your proxy\"; otherwise all visitors share one limit."
+msgstr ""
+"Anmodninger når WordPress fra %s, en privat adresse – normalt en proxy eller "
+"load balancer foran webstedet. Hvis det er tilfældet, så angiv den under "
+"Indstillinger → \"Din proxy\"; ellers deler alle besøgende én grænse."
+
+#: admin/menu.php:223
+msgid ""
+"WPS Hide Login is active as well. Two plugins moving the same page take "
+"turns answering it — deactivate WPS Hide Login once you have copied its "
+"address here."
+msgstr ""
+"WPS Hide Login er også aktiv. To plugins, der flytter den samme side, "
+"skiftes til at svare på den – deaktiver WPS Hide Login, når du har kopieret "
+"adressen herfra."
+
+#: admin/network.php:46 admin/network.php:90
+msgid "You do not have permission to change these settings."
+msgstr "Du har ikke tilladelse til at ændre disse indstillinger."
+
+#: admin/network.php:64
+#, php-format
+msgid ""
+"That address is already taken on some sites, so the sign-in page would be a "
+"404 there: %s"
+msgstr ""
+"Adressen er allerede i brug på nogle websteder, så login-siden ville vise en "
+"404-fejl der: %s"
+
+#: admin/network.php:74
+msgid "Settings saved for every site that follows the network."
+msgstr "Indstillingerne er gemt for alle websteder, der følger netværket."
+
+#: admin/network.php:112
+msgid ""
+"This site follows the network's Login Guard settings. They protect every "
+"site of the network, including sites added later."
+msgstr ""
+"Dette websted følger netværkets Login Guard-indstillinger. De beskytter alle "
+"websteder i netværket, også dem der tilføjes senere."
+
+#: admin/network.php:114
+msgid "This site has its own Login Guard settings instead of the network's."
+msgstr ""
+"Dette websted har sine egne Login Guard-indstillinger i stedet for "
+"netværkets."
+
+#: admin/network.php:121
+msgid "Open the network settings"
+msgstr "Åbn netværksindstillingerne"
+
+#: admin/network.php:130
+msgid "Give this site its own settings"
+msgstr "Giv dette websted sine egne indstillinger"
+
+#: admin/network.php:130
+msgid "Follow the network settings again"
+msgstr "Følg netværksindstillingerne igen"
+
+#: admin/profile.php:36
+msgid ""
+"Two-factor sign-in is switched off for the whole site by a line in wp-"
+"config.php."
+msgstr ""
+"To-faktor-login er slået fra for hele webstedet af en linje i wp-config.php."
+
+#: admin/profile.php:45
+msgid ""
+"This account has not set up two-factor sign-in. Only the account holder can "
+"set it up, because only they can hold the second factor."
+msgstr ""
+"Denne konto har ikke sat to-faktor-login op. Kun kontoejeren kan gøre det, "
+"fordi kun vedkommende kan have den anden faktor."
+
+#: admin/profile.php:49
+msgid ""
+"This account&#8217;s role is one you have said must use two-factor sign-in."
+msgstr "Denne kontos rolle er en, du har angivet skal bruge to-faktor-login."
+
+#: admin/profile.php:68
+msgid "On."
+msgstr "Til"
+
+#: admin/profile.php:69
+msgid ""
+"Signing in asks for a code from the authenticator app after the password."
+msgstr "Login kræver en kode fra autentificeringsappen efter adgangskoden."
+
+#: admin/profile.php:75
+#, php-format
+msgid "%d recovery code left."
+msgid_plural "%d recovery codes left."
+msgstr[0] "%d gendannelseskode tilbage."
+msgstr[1] "%d gendannelseskoder tilbage."
+
+#: admin/profile.php:79
+msgid "Each one works once, for the day the phone is not to hand."
+msgstr "Hver virker én gang, til den dag telefonen ikke er ved hånden."
+
+#: admin/profile.php:85
+msgid "Make a new set of recovery codes"
+msgstr "Lav et nyt sæt gendannelseskoder"
+
+#: admin/profile.php:90
+msgid "Switch two-factor sign-in off for this account?"
+msgstr "Slå to-faktor-login fra for denne konto?"
+
+#: admin/profile.php:94
+msgid "Switch it off for my account"
+msgstr "Slå det fra for min konto"
+
+#: admin/profile.php:95
+msgid "Switch it off for this account"
+msgstr "Slå det fra for denne konto"
+
+#: admin/profile.php:103
+msgid ""
+"Your role has to use two-factor sign-in, so it stays on. Lost the phone? "
+"Sign in with a recovery code and set it up again, or ask another "
+"administrator to switch it off for you."
+msgstr ""
+"Din rolle skal bruge totrins-login, så det forbliver slået til. Har du "
+"mistet telefonen? Log ind med en gendannelseskode og sæt det op igen, eller "
+"bed en anden administrator om at slå det fra for dig."
+
+#: admin/profile.php:108
+msgid ""
+"Switching it off from here is the way back for somebody who has lost both "
+"their phone and their recovery codes. It is written to the Login Guard "
+"journal with your name on it."
+msgstr ""
+"At slå det fra herfra er vejen tilbage for en, der har mistet både sin "
+"telefon og sine gendannelseskoder. Det bliver skrevet i Login Guard-"
+"journalen med dit navn på."
+
+#: admin/profile.php:133
+msgid "QR code for your authenticator app"
+msgstr "QR-kode til din autentificeringsapp"
+
+#: admin/profile.php:136
+msgid ""
+"Scan this with an authenticator app — any of them will do — then type the "
+"six digits it shows, to prove your phone and this site agree. Nothing is "
+"switched on until they do."
+msgstr ""
+"Scan denne med en autentificeringsapp – hvilken som helst virker – og "
+"indtast derefter de seks cifre, den viser, for at bevise at din telefon og "
+"dette websted er enige. Intet bliver slået til, før de er det."
+
+#: admin/profile.php:144
+msgid ""
+"The QR code could not be drawn. Type the key below into the app by hand "
+"instead — it works exactly the same."
+msgstr ""
+"QR-koden kunne ikke tegnes. Indtast i stedet nøglen nedenfor manuelt i appen "
+"– det virker helt på samme måde."
+
+#: admin/profile.php:149
+msgid "Or type this key in by hand"
+msgstr "Eller indtast denne nøgle manuelt"
+
+#: admin/profile.php:152
+msgid ""
+"The QR code is drawn on your own server. The key is not sent anywhere to "
+"make it — that is the one value that must never leave this site."
+msgstr ""
+"QR-koden tegnes på din egen server. Nøglen sendes ikke nogen steder for at "
+"lave den – det er den ene værdi, som aldrig må forlade dette websted."
+
+#: admin/profile.php:155
+msgid "Code from the app"
+msgstr "Kode fra appen"
+
+#: admin/profile.php:161
+msgid "Switch on two-factor sign-in"
+msgstr "Slå to-faktor-login til"
+
+#: admin/profile.php:207
+msgid ""
+"Your recovery codes. Write them down now — this is the only time they are "
+"shown."
+msgstr ""
+"Dine gendannelseskoder. Skriv dem ned nu – dette er eneste gang, de vises."
+
+#: admin/profile.php:214
+msgid ""
+"Each one signs you in once, instead of a code from the app. Only their "
+"hashes are kept here, so nobody can read them back — not you, not us."
+msgstr ""
+"Hver af dem logger dig ind én gang i stedet for en kode fra appen. Kun deres "
+"hashes gemmes her, så ingen kan læse dem tilbage – ikke dig, ikke os."
+
+#: admin/profile.php:265
+msgid ""
+"Two-factor sign-in was switched on for this account, after a code from the "
+"app matched."
+msgstr ""
+"To-faktor-login blev slået til for denne konto, efter at en kode fra appen "
+"matchede."
+
+#: admin/settings.php:144
+msgid "Login Guard settings for the network"
+msgstr "Login Guard-indstillinger for netværket"
+
+#: admin/settings.php:154
+msgid ""
+"These settings protect every site of the network that has no settings of its "
+"own — including sites created later."
+msgstr ""
+"Disse indstillinger beskytter alle websteder i netværket, der ikke har deres "
+"egne indstillinger – også websteder, der oprettes senere."
+
+#: admin/settings.php:172
+msgid "Where the sign-in page lives"
+msgstr "Hvor log-in-siden ligger"
+
+#: admin/settings.php:174
+msgid ""
+"Moving the page stops the automated traffic that only ever knocks on wp-"
+"login.php. It is not a lock — anybody who learns the new address can still "
+"knock — so treat it as one layer, with the attempt limit below doing the "
+"actual work."
+msgstr ""
+"Når siden flyttes, stopper den automatiske trafik, som ellers kun banker på "
+"wp-login.php. Det er ikke en lås – alle, der finder den nye adresse, kan "
+"stadig banke på – så brug det som ét lag, mens forsøgsgrænsen nedenfor står "
+"for det egentlige arbejde."
+
+#: admin/settings.php:179
+msgid "Move the sign-in page"
+msgstr "Flyt login-siden"
+
+#: admin/settings.php:180
+msgid "The new address is e-mailed to you and shown on the Overview tab."
+msgstr "Den nye adresse sendes til dig via e-mail og vises på fanen Oversigt."
+
+#: admin/settings.php:184
+msgid "New address"
+msgstr "Ny adresse"
+
+#: admin/settings.php:192
+msgid ""
+"Lower-case letters, numbers and hyphens. If a page, post, category or tag "
+"already uses that address, the setting is refused and says so — a login page "
+"hiding behind an existing page is the most common way this feature turns "
+"into a 404."
+msgstr ""
+"Små bogstaver, tal og bindestreger. Hvis en side, et indlæg, en kategori "
+"eller et tag allerede bruger den adresse, afvises indstillingen med en "
+"besked – en login-side, der gemmer sig bag en eksisterende side, er den mest "
+"almindelige måde, denne funktion ender som en 404 på."
+
+#: admin/settings.php:199
+msgid "What somebody gets at the old wp-login.php address"
+msgstr "Det, man får på den gamle wp-login.php-adresse"
+
+#: admin/settings.php:201
+msgid "Your theme&#8217;s own 404 page"
+msgstr "Dit temas egen 404-side"
+
+#: admin/settings.php:202
+msgid "The front page"
+msgstr "Forsiden"
+
+#: admin/settings.php:203
+msgid "An address you choose"
+msgstr "En adresse, du vælger"
+
+#: admin/settings.php:206
+msgid ""
+"Looks exactly like any other address that does not exist, which is the point."
+msgstr ""
+"Ser præcis ud som enhver anden adresse, der ikke findes, og det er meningen."
+
+#: admin/settings.php:207
+msgid "Friendlier, but tells a visitor that something is there."
+msgstr "Mere venlig, men fortæller en besøgende, at der er noget der."
+
+#: admin/settings.php:212
+msgid "Address to send them to"
+msgstr "Adresse, de skal sendes til"
+
+#: admin/settings.php:222
+msgid "What a signed-out visitor gets at /wp-admin/"
+msgstr "Hvad en besøgende uden login får på /wp-admin/"
+
+#: admin/settings.php:224
+msgid "The same 404 as the old sign-in address"
+msgstr "Den samme 404 som den gamle login-adresse"
+
+#: admin/settings.php:225
+msgid "The sign-in page, remembering where they were going"
+msgstr "Login-siden, der husker, hvor de var på vej hen"
+
+#: admin/settings.php:228
+msgid ""
+"Nothing gives the new address away. The page they were trying to reach is "
+"not remembered, because there is nowhere safe to remember it to."
+msgstr ""
+"Intet afslører den nye adresse. Siden, de prøvede at nå, huskes ikke, fordi "
+"der ikke er noget sikkert sted at huske den."
+
+#: admin/settings.php:229
+msgid ""
+"More convenient: the link they clicked still works after signing in. But "
+"anybody who opens /wp-admin/ is shown the new address in their own address "
+"bar."
+msgstr ""
+"Mere praktisk: linket, de klikkede på, virker stadig efter login. Men alle, "
+"der åbner /wp-admin/, ser den nye adresse i deres egen adresselinje."
+
+#: admin/settings.php:235
+msgid "E-mail the address to the site administrator whenever it changes"
+msgstr ""
+"Send adressen til webstedsadministratoren via e-mail, hver gang den ændres"
+
+#: admin/settings.php:236
+msgid ""
+"Sent from your own site, through your own mail setup, to the address in "
+"Settings → General. Nothing is sent to us."
+msgstr ""
+"Sendes fra dit eget websted via din egen mailopsætning til adressen i "
+"Indstillinger → Generelt. Intet sendes til os."
+
+#: admin/settings.php:240
+msgid ""
+"Take the \"Log in\" and \"Register\" links off public pages for visitors"
+msgstr ""
+"Fjern \"Log ind\"- og \"Registrer\"-linkene fra offentlige sider for "
+"besøgende"
+
+#: admin/settings.php:241
+msgid ""
+"Those links point at the new address, so anyone hovering over them reads it. "
+"Leave this off if visitors sign in from your pages — a shop's My account "
+"page, \"log in to reply\" under comments."
+msgstr ""
+"Disse links peger på den nye adresse, så alle, der holder musen over dem, "
+"kan se den. Lad dette være slået fra, hvis besøgende logger ind fra dine "
+"sider – en butiks Min konto-side, \"log ind for at svare\" under kommentarer."
+
+#: admin/settings.php:245
+msgid "Failed sign-ins"
+msgstr "Mislykkede loginforsøg"
+
+#: admin/settings.php:247
+msgid ""
+"Two counters, answering two different questions. The first notices one "
+"machine working through passwords. The second notices one account being "
+"tried from everywhere at once, which the first cannot see."
+msgstr ""
+"To tællere, der besvarer to forskellige spørgsmål. Den første opdager én "
+"maskine, der prøver sig frem med adgangskoder. Den anden opdager én konto, "
+"der prøves fra mange steder på én gang, hvilket den første ikke kan se."
+
+#: admin/settings.php:250
+msgid "Limit failed sign-ins"
+msgstr "Begræns mislykkede loginforsøg"
+
+#: admin/settings.php:251
+msgid "Failures from one address:"
+msgstr "Fejl fra én adresse:"
+
+#: admin/settings.php:251 admin/settings.php:253
+msgid "attempts"
+msgstr "forsøg"
+
+#: admin/settings.php:252 admin/settings.php:254
+msgid "counted over:"
+msgstr "talt over:"
+
+#: admin/settings.php:252 admin/settings.php:254 admin/settings.php:255
+#: admin/settings.php:261
+msgid "minutes"
+msgstr "minutter"
+
+#: admin/settings.php:253
+msgid "Failures for one username:"
+msgstr "Fejl for ét brugernavn:"
+
+#: admin/settings.php:255
+msgid "Then wait:"
+msgstr "Vent derefter:"
+
+#: admin/settings.php:258
+msgid "Double the wait each time the same address comes back"
+msgstr "Fordobl ventetiden, hver gang den samme adresse kommer tilbage"
+
+#: admin/settings.php:259
+msgid ""
+"A person who mistypes their password twice is not affected. Something that "
+"keeps coming back waits longer each time."
+msgstr ""
+"En person, der taster sin adgangskode forkert to gange, bliver ikke "
+"påvirket. Noget, der bliver ved med at komme tilbage, venter længere hver "
+"gang."
+
+#: admin/settings.php:261
+msgid "but never longer than:"
+msgstr "men aldrig længere end:"
+
+#: admin/settings.php:264
+msgid ""
+"Every lockout ends by itself. There is no permanent ban here, and there is "
+"not going to be one: a plugin that can put you outside your own site forever "
+"has stopped being a security tool."
+msgstr ""
+"Hver spærring ophæves af sig selv. Der er ingen permanent udelukkelse her, "
+"og det kommer der heller ikke: et plugin, der kan lukke dig ude af dit eget "
+"websted for altid, er holdt op med at være et sikkerhedsværktøj."
+
+#: admin/settings.php:270
+msgid "Addresses that are never limited"
+msgstr "Adresser, der aldrig begrænses"
+
+#: admin/settings.php:271
+msgid ""
+"One per line. A single address, or a range in CIDR form such as "
+"203.0.113.0/24. Your office, so a bad afternoon never locks the whole team "
+"out."
+msgstr ""
+"Én pr. linje. En enkelt adresse eller et område i CIDR-format, f.eks. "
+"203.0.113.0/24. Dit kontor, så en dårlig eftermiddag aldrig låser hele "
+"teamet ude."
+
+#: admin/settings.php:275
+msgid "Addresses that may never sign in"
+msgstr "Adresser, der aldrig må logge ind"
+
+#: admin/settings.php:276
+msgid ""
+"One per line, same format. These are refused before the password is even "
+"looked at."
+msgstr ""
+"Én pr. linje, samme format. Disse afvises, før adgangskoden overhovedet "
+"tjekkes."
+
+#: admin/settings.php:285
+msgid "Offer two-factor sign-in with an authenticator app"
+msgstr "Tilbyd tofaktorl login med en autentifikationsapp"
+
+#: admin/settings.php:286
+msgid ""
+"Each person turns it on from their own profile. Codes are worked out on your "
+"server and in their app — nothing is sent anywhere."
+msgstr ""
+"Hver person slår det til fra sin egen profil. Koderne beregnes på din server "
+"og i deres app – intet sendes nogen steder."
+
+#: admin/settings.php:291
+msgid "Accept codes this many steps either side of now:"
+msgstr "Accepter koder, der ligger så mange trin på hver side af nu:"
+
+#: admin/settings.php:294
+msgid "× 30 seconds"
+msgstr "× 30 sekunder"
+
+#: admin/settings.php:298
+msgid ""
+"One step allows for a phone clock that is up to half a minute out. Raise it "
+"only if people report codes being refused; every extra step is one more code "
+"an attacker could guess."
+msgstr ""
+"Ét trin tillader et telefonur, der er op til et halvt minut forkert. Hæv kun "
+"dette, hvis folk rapporterer, at koder bliver afvist; hvert ekstra trin er "
+"endnu en kode, en angriber kunne gætte."
+
+#: admin/settings.php:301
+msgid "What the sign-in page gives away"
+msgstr "Hvad login-siden afslører"
+
+#: admin/settings.php:305
+msgid "Say the same thing whether the username or the password was wrong"
+msgstr "Sig det samme, uanset om brugernavnet eller adgangskoden var forkert"
+
+#: admin/settings.php:306
+msgid ""
+"WordPress normally says \"unknown username\", which tells a stranger which "
+"accounts exist. This also stops the lost-password form confirming an address."
+msgstr ""
+"WordPress siger normalt \"ukendt brugernavn\", hvilket fortæller en fremmed, "
+"hvilke konti der findes. Det forhindrer også formularen til glemt "
+"adgangskode i at bekræfte en adresse."
+
+#: admin/settings.php:310
+msgid "Ignore /?author=1 and the rest"
+msgstr "Ignorér /?author=1 og resten"
+
+#: admin/settings.php:311
+msgid ""
+"That address quietly redirects to an author page and hands over the "
+"username. Visitors are sent to the front page instead."
+msgstr ""
+"Den adresse omdirigerer stille og roligt til en forfatterside og afslører "
+"brugernavnet. Besøgende sendes i stedet til forsiden."
+
+#: admin/settings.php:315
+msgid "Do not list users over the REST API to strangers"
+msgstr "Vis ikke brugere via REST API'et til fremmede"
+
+#: admin/settings.php:316
+msgid ""
+"Off by default: some themes and block patterns read that list, and breaking "
+"a site to hide a set of display names is rarely worth it."
+msgstr ""
+"Som standard slået fra: nogle temaer og blokmønstre læser den liste, og det "
+"er sjældent umagen værd at ødelægge et websted for at skjule et sæt "
+"visningsnavne."
+
+#: admin/settings.php:320
+msgid "Switch XML-RPC off"
+msgstr "Slå XML-RPC fra"
+
+#: admin/settings.php:321
+msgid ""
+"Off by default: the WordPress mobile apps, Jetpack and several publishing "
+"tools need it. If you use none of them, switching it off closes the one sign-"
+"in route that never sees this plugin."
+msgstr ""
+"Som standard slået fra: WordPress' mobilapps, Jetpack og flere "
+"publiceringsværktøjer har brug for det. Hvis du ikke bruger nogen af dem, "
+"lukker du med dette den ene login-rute, som aldrig ser dette plugin."
+
+#: admin/settings.php:325
+msgid "Refuse the usernames below outright"
+msgstr "Afvis navnene nedenfor helt"
+
+#: admin/settings.php:326
+msgid ""
+"A name on this list that turns out to belong to a real administrator is "
+"always let through anyway — that is almost certainly your own account, and "
+"the list is not worth locking you out for."
+msgstr ""
+"Et navn på denne liste, som viser sig at tilhøre en rigtig administrator, "
+"bliver altid alligevel lukket igennem – det er næsten sikkert din egen "
+"konto, og listen er ikke værd at låse dig ude for."
+
+#: admin/settings.php:328
+msgid "Usernames that never sign in here"
+msgstr "Brugernavne, der aldrig logger ind her"
+
+#: admin/settings.php:328
+msgid "One per line."
+msgstr "Ét pr. linje."
+
+#: admin/settings.php:331
+msgid "Countries"
+msgstr "Lande"
+
+#: admin/settings.php:337
+#, php-format
+msgid ""
+"Your server is telling WordPress the country for each request, through %1$s. "
+"It says this request came from %2$s."
+msgstr ""
+"Din server fortæller WordPress landet for hver forespørgsel via %1$s. Den "
+"siger, at denne forespørgsel kom fra %2$s."
+
+#: admin/settings.php:342
+msgid ""
+"Your server is not telling WordPress which country a request came from, so "
+"this cannot do anything yet. There is no address database in this plugin and "
+"no lookup service behind it: either something in front of WordPress — "
+"Cloudflare, a CDN, mod_geoip — works the country out, or nobody does."
+msgstr ""
+"Din server fortæller ikke WordPress, hvilket land en forespørgsel kom fra, "
+"så dette kan endnu ikke gøre noget. Der er ingen adresse-database i dette "
+"plugin og ingen opslagstjeneste bag det: enten finder noget foran WordPress "
+"– Cloudflare, et CDN, mod_geoip – landet, eller også gør ingen."
+
+#: admin/settings.php:349
+msgid "Country rule"
+msgstr "Landeregel"
+
+#: admin/settings.php:351
+msgid "Off"
+msgstr "Fra"
+
+#: admin/settings.php:352
+msgid "Only the countries listed below may sign in"
+msgstr "Kun de lande, der er angivet nedenfor, må logge ind"
+
+#: admin/settings.php:353
+msgid "The countries listed below may not sign in"
+msgstr "De lande, der er angivet nedenfor, må ikke logge ind"
+
+#: admin/settings.php:358
+msgid "Country codes"
+msgstr "Landekoder"
+
+#: admin/settings.php:359
+msgid "Two letters each, for example DK. One per line or separated by commas."
+msgstr "To bogstaver hver, f.eks. DK. Ét pr. linje eller adskilt med kommaer."
+
+#: admin/settings.php:363
+msgid ""
+"Worth knowing before you rely on this: a country header is only trustworthy "
+"when something in front of WordPress sets it and strips whatever the visitor "
+"sent. On a site that is not behind such a thing, anybody can claim any "
+"country. A request whose country is unknown is always let through, so that "
+"the day the header stops arriving, you can still sign in."
+msgstr ""
+"Værd at vide, før du stoler på dette: en landeheader er kun pålidelig, når "
+"noget foran WordPress sætter den og fjerner det, besøgende sendte. På et "
+"websted, der ikke er bag sådan noget, kan hvem som helst påstå hvilket som "
+"helst land. En forespørgsel, hvis land er ukendt, bliver altid lukket "
+"igennem, så du stadig kan logge ind den dag, headeren holder op med at komme."
+
+#: admin/settings.php:366
+msgid "The journal"
+msgstr "Journalen"
+
+#: admin/settings.php:368
+msgid "Keep a journal of sign-in events"
+msgstr "Før journal over login-hændelser"
+
+#: admin/settings.php:369
+msgid "Record successful sign-ins too"
+msgstr "Registrér også vellykkede logins"
+
+#: admin/settings.php:369
+msgid ""
+"Useful as a record of who signed in and when; it does make the journal "
+"longer."
+msgstr ""
+"Nyttigt som en oversigt over, hvem der loggede ind og hvornår; det gør "
+"journalen længere."
+
+#: admin/settings.php:370
+msgid "Store the visitor&#8217;s address"
+msgstr "Gem besøgendens adresse"
+
+#: admin/settings.php:370
+msgid ""
+"Switching this off leaves the counters working for the current request but "
+"empties the address column, so you can no longer see where attempts came "
+"from."
+msgstr ""
+"Hvis du slår dette fra, virker tællerne stadig for den aktuelle "
+"forespørgsel, men adressekolonnen tømmes, så du ikke længere kan se, hvor "
+"forsøgene kom fra."
+
+#: admin/settings.php:371
+msgid "Delete entries after"
+msgstr "Slet poster efter"
+
+#: admin/settings.php:371
+msgid "days"
+msgstr "dage"
+
+#: admin/settings.php:391
+msgid "Roles that must use it"
+msgstr "Roller, der skal bruge det"
+
+#: admin/settings.php:401
+msgid ""
+"Somebody in one of these roles who has not set it up is taken to their "
+"profile after signing in, not refused. Refusing would lock out every account "
+"the moment you ticked the box, including yours."
+msgstr ""
+"En person i en af disse roller, som ikke har sat det op, sendes til sin "
+"profil efter login, ikke afvises. En afvisning ville låse alle konti ude i "
+"det øjeblik, du markerede feltet, også din egen."
+
+#: admin/settings.php:415
+msgid "Where a visitor's address comes from"
+msgstr "Hvor en besøgendes adresse kommer fra"
+
+#: admin/settings.php:417
+msgid "The connection itself (most sites)"
+msgstr "Forbindelsen selv (de fleste websteder)"
+
+#: admin/settings.php:418
+msgid "Cloudflare"
+msgstr "Cloudflare"
+
+#: admin/settings.php:419
+msgid "Your proxy or load balancer"
+msgstr "Din proxy eller load balancer"
+
+#: admin/settings.php:422
+msgid "Nothing a visitor sends can change it, which is why it is the default."
+msgstr "Intet, en besøgende sender, kan ændre det, og derfor er det standard."
+
+#: admin/settings.php:423
+msgid ""
+"Reads CF-Connecting-IP, but only when the request really came from "
+"Cloudflare's own network. From anywhere else the header is ignored."
+msgstr ""
+"Læser CF-Connecting-IP, men kun når anmodningen virkelig kom fra Cloudflares "
+"eget netværk. Fra andre steder ignoreres headeren."
+
+#: admin/settings.php:424
+msgid ""
+"Reads the header below, but only when the request came from one of the proxy "
+"addresses below."
+msgstr ""
+"Læser headeren nedenfor, men kun når anmodningen kom fra en af proxy-"
+"adresserne nedenfor."
+
+#: admin/settings.php:429
+msgid "Your proxy"
+msgstr "Din proxy"
+
+#: admin/settings.php:430
+msgid ""
+"One address or CIDR range per line — the machines in front of this site, "
+"never a visitor."
+msgstr ""
+"Én adresse eller CIDR-område pr. linje – maskinerne foran dette websted, "
+"aldrig en besøgende."
+
+#: admin/settings.php:434
+msgid "Header your proxy sets:"
+msgstr "Header som din proxy sætter:"
+
+#: admin/settings.php:443
+#, php-format
+msgid "This page reached your server from %1$s; the plugin counts you as %2$s."
+msgstr "Denne side nåede din server fra %1$s; pluginet regner dig som %2$s."
+
+#: includes/attempts.php:62
+#, php-format
+msgid "This address is on your deny list (%s)."
+msgstr "Denne adresse er på din afvisningsliste (%s)."
+
+#: includes/attempts.php:77
+#, php-format
+msgid "You listed %s as a name that never signs in to this site."
+msgstr "Du har angivet %s som et navn, der aldrig logger ind på dette websted."
+
+#: includes/attempts.php:99
+#, php-format
+msgid "%d minute left"
+msgid_plural "%d minutes left"
+msgstr[0] "%d minut tilbage"
+msgstr[1] "%d minutter tilbage"
+
+#: includes/attempts.php:105
+#, php-format
+msgid "<strong>Too many attempts.</strong> Try again in %d minute."
+msgid_plural "<strong>Too many attempts.</strong> Try again in %d minutes."
+msgstr[0] "<strong>For mange forsøg.</strong> Prøv igen om %d minut."
+msgstr[1] "<strong>For mange forsøg.</strong> Prøv igen om %d minutter."
+
+#: includes/attempts.php:141
+msgid "<strong>Error:</strong> Sign-in is not available from here."
+msgstr "<strong>Fejl:</strong> Login er ikke tilgængeligt herfra."
+
+#: includes/attempts.php:220
+msgid "The username or the password was wrong."
+msgstr "Brugernavnet eller adgangskoden var forkert."
+
+#: includes/attempts.php:241
+#, php-format
+msgid "%1$d failed sign-ins from this address within %2$d minutes."
+msgstr "%1$d mislykkede logins fra denne adresse inden for %2$d minutter."
+
+#: includes/attempts.php:255
+#, php-format
+msgid ""
+"%1$d failed sign-ins from this address in %2$d minutes, so it is held out "
+"for %3$d minutes."
+msgstr ""
+"%1$d mislykkede logins fra denne adresse på %2$d minutter, så den blokeres i "
+"%3$d minutter."
+
+#: includes/attempts.php:274
+#, php-format
+msgid ""
+"%1$d failed sign-ins for this username within %2$d minutes, from any address."
+msgstr ""
+"%1$d mislykkede logins for dette brugernavn inden for %2$d minutter, fra "
+"enhver adresse."
+
+#: includes/attempts.php:288
+#, php-format
+msgid ""
+"%1$d failed sign-ins for this username in %2$d minutes, so it is held out "
+"for %3$d minutes."
+msgstr ""
+"%1$d mislykkede logins for dette brugernavn på %2$d minutter, så det "
+"blokeres i %3$d minutter."
+
+#: includes/attempts.php:319
+msgid "Signed in successfully."
+msgstr "Logget ind med succes."
+
+#: includes/blocks.php:194
+msgid "You lifted this block by hand."
+msgstr "Du ophævede denne blokering manuelt."
+
+#: includes/geo.php:139
+#, php-format
+msgid ""
+"Sign-in is limited to the countries you listed, and this request looks like "
+"it came from %s."
+msgstr ""
+"Login er begrænset til de lande, du har angivet, og denne anmodning ser ud "
+"til at komme fra %s."
+
+#: includes/geo.php:146
+#, php-format
+msgid "You asked for sign-ins from %s to be refused."
+msgstr "Du har bedt om, at logins fra %s skal afvises."
+
+#: includes/hardening.php:50
+msgid "<strong>Error:</strong> The username or password is not right."
+msgstr ""
+"<strong>Fejl:</strong> Brugernavnet eller adgangskoden er ikke korrekt."
+
+#: includes/hardening.php:106
+msgid ""
+"A password reset was asked for an account that does not exist. The visitor "
+"was shown the same screen a real account gets, so the form cannot be used to "
+"find out which accounts exist."
+msgstr ""
+"Der blev anmodet om nulstilling af adgangskode for en konto, der ikke "
+"findes. Besøgende så den samme skærm, som en rigtig konto får, så formularen "
+"kan ikke bruges til at finde ud af, hvilke konti der findes."
+
+#: includes/hardening.php:166
+msgid "Sorry, you are not allowed to list users."
+msgstr "Beklager, du har ikke tilladelse til at liste brugere."
+
+#: includes/integrations/antispam.php:82
+msgid ""
+"This address is currently held out by Login Guard for too many failed sign-"
+"ins."
+msgstr ""
+"Denne adresse er i øjeblikket blokeret af Login Guard på grund af for mange "
+"mislykkede logins."
+
+#: includes/integrations/antispam.php:92
+#, php-format
+msgid "%1$d failed sign-ins from this address in the last %2$d minutes."
+msgstr "%1$d mislykkede logins fra denne adresse i de sidste %2$d minutter."
+
+#: includes/integrations/antispam.php:113
+msgid ""
+"Lynbro Anti-Spam is active and is scoring what gets posted to the sign-in "
+"form. Login Guard does not repeat that work: it handles the address, the "
+"attempt limits and two-factor, and passes Anti-Spam what it knows about "
+"failed sign-ins from each address."
+msgstr ""
+"Lynbro Anti-Spam er aktiv og vurderer det, der bliver sendt til "
+"loginformularen. Login Guard gentager ikke det arbejde: det håndterer "
+"adressen, forsøgsgrænserne og to-faktor og sender Anti-Spam det, det ved om "
+"mislykkede logins fra hver adresse."
+
+#: includes/integrations/antispam.php:115
+msgid ""
+"Lynbro Anti-Spam is installed but is not set to guard the sign-in form. "
+"Switching that on in its settings adds hidden-field and timing checks to "
+"what Login Guard already does."
+msgstr ""
+"Lynbro Anti-Spam er installeret, men er ikke indstillet til at beskytte "
+"loginformularen. Slår du det til i dens indstillinger, tilføjes skjulte "
+"felter og tidskontroller til det, Login Guard allerede gør."
+
+#: includes/integrations/wps-hide-login.php:79
+msgid "WPS Hide Login has no address stored on this site."
+msgstr "WPS Hide Login har ingen adresse gemt på dette websted."
+
+#: includes/log.php:65
+msgid "Sign-in failed"
+msgstr "Login mislykkedes"
+
+#: includes/log.php:66
+msgid "Signed in"
+msgstr "Logget ind"
+
+#: includes/log.php:67
+msgid "Locked out"
+msgstr "Blokeret"
+
+#: includes/log.php:68
+msgid "Sign-in refused"
+msgstr "Login afvist"
+
+#: includes/log.php:69
+msgid "Old login address visited"
+msgstr "Gammel loginadresse besøgt"
+
+#: includes/log.php:70
+msgid "Two-factor code rejected"
+msgstr "To-faktor-kode afvist"
+
+#: includes/log.php:71
+msgid "Two-factor code accepted"
+msgstr "To-faktor-kode accepteret"
+
+#: includes/log.php:72
+msgid "Block lifted by you"
+msgstr "Blokering ophævet af dig"
+
+#: includes/log.php:73
+msgid "Login address changed"
+msgstr "Loginadresse ændret"
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Vores plugins"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Billedoptimering"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Konverter til WebP og AVIF, tilpas store billeder og lazy-load dem – alt på "
+"din egen server."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI Studio"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no "
+"credits in between."
+msgstr ""
+"Skriv og illustrér indlæg med AI på din egen OpenAI-nøgle – til kostpris, "
+"uden mellemliggende credits."
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analyser"
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Selvhostet, cookiefri analyse med funnels. Besøgsdata forlader aldrig din "
+"database."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Tags"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel og mere uden kode – hvert tag "
+"venter på samtykke."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Formularer"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Formularer med gratis og ubegrænset gemte indsendelser, server-side betinget "
+"logik og signerede webhooks."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Verificér"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a "
+"one-time code by e-mail or SMS."
+msgstr ""
+"Fang fejlindtastede e-maildomæner og forkerte telefonnumre, og bekræft dem "
+"med en engangskode via e-mail eller SMS."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Cache"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Pålidelig tømning af nginx FastCGI-cache og Redis objekt-cache, hvor hver "
+"tømning verificeres mod selve cachen."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Booking"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Aftalebooking til én virksomhed på din egen server: ydelser, medarbejdere, "
+"tidsplaner, påmindelser og flytning fra Amelia med ét klik."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Oversæt"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Kør dit site på flere sprog med maskinoversættelse på din egen OpenAI-nøgle "
+"– intet målt, intet solgt pr. ord."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Kontaktknapper"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, telefon og livechat i én hurtig knap – chatscripts "
+"indlæses kun, når en besøgende beder om det."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Skjold"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes "
+"and the hardening switches every site needs."
+msgstr ""
+"Sikkerheds-headere, HTTPS med HSTS, en lille firewall mod injektionsforsøg "
+"og de hærdningsindstillinger, alle sites har brug for."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Anti-Spam"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Spamkontrol der kører på din egen server. Ingen konto, intet abonnement, "
+"hver blokering forklares – og en tilbageholdt besked går aldrig tabt."
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with "
+"three ways back in."
+msgstr ""
+"Flyt wp-login.php, begræns mislykkede logins og tilføj app-baseret to-faktor "
+"– med tre måder at komme ind igen."
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Cookie-samtykke"
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject "
+"button and 35 languages."
+msgstr ""
+"Et GDPR- og ePrivacy-banner med Consent Mode v2, en lige så fremtrædende "
+"Afvis-knap og 35 sprog."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Aktivitetslog"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Hvem gjorde hvad, hvornår og hvorfra – gemt på din egen server, søgbart, "
+"eksportérbart og slettet efter din tidsplan."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Databeholdning"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a "
+"schedule — with a dry run before every deletion."
+msgstr ""
+"Find hvor persondata faktisk ligger i din database, og slet det efter en "
+"tidsplan – med prøvekørsel før hver sletning."
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Tilgængelighed"
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Scan alle sider for WCAG 2.2 AA og ret det, der kan rettes sikkert. Ingen "
+"overlay, ingen sideloft."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Hjemmeside-tjek"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Et gratis webstedstjek for dine besøgende: HTTPS, headere, cookies før "
+"samtykke, tilgængelighed, SPF/DKIM/DMARC – rapport på skærmen."
+
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Letvægts-SEO med gratis LocalBusiness-schema, sitemaps og sociale kort. "
+"Intet sender data hjem."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP-mailer"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"WordPress-e-mails via din egen SMTP-server – med e-mail-log, gensend, "
+"backupforbindelse og fejlalarmer."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Nyhedsbrev"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the "
+"last edit and approval by typing the exact recipient count."
+msgstr ""
+"Selvhostede nyhedsbreve med sikker udsendelse: samtykkeregistrering, en test "
+"efter den seneste redigering og godkendelse ved at indtaste det præcise "
+"antal modtagere."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Socialt feed"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr "Et Instagram-feed på dit site uden en Meta-token gemt i WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Anmeldelses-cache"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Vis dine Google-anmeldelser uden at lægge en API-nøgle i WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Links"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Find døde links og håndter viderestillinger på din egen server, med årsagen "
+"til hver afgørelse."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse Autofuldførelse"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Dansk adresse-autofuldførelse og validering til WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable og EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge Lookup"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Slå danske køretøjer (DMR) og virksomheder (CVR) op via nummerplade, "
+"stelnummer eller CVR-nummer."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR Checkout"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES) "
+"validation and an EAN/GLN field."
+msgstr ""
+"Dansk B2B-checkout til WooCommerce: CVR-virksomhedsautoudfyldning, CVR/EU-"
+"moms (VIES) validering og et EAN/GLN-felt."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Dansk Forsendelse"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Gratis valg af afhentningssted for PostNord og GLS Danmark ved WooCommerce-"
+"checkout samt rene forsendelsesmetoder."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API-godkendelse"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokens til REST API, som du faktisk kan tilbagekalde, med scopes og "
+"log over afvisninger."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Utilstrækkelige rettigheder."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro-plugins"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no "
+"credits, your data stays on your site."
+msgstr ""
+"Generøse WordPress-plugins med fokus på privatliv – udviklet i Danmark. "
+"Gratis kerner, ingen credits, dine data bliver på dit site."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Flere fra Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Resten af pakken. Det, der allerede findes på dette websted, er markeret; "
+"intet installeres uden din anmodning."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Aktiv"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Installeret"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "På WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Kommer snart"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Aktivér"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Installer nu"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Se på WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Læs mere"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Om Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro bygger virkelig gratis WordPress-plugins med fokus på privatliv og "
+"generøse gratis kerner – ingen credits, ingen betalingsmure på det "
+"essentielle, dine data på dit eget site. Fremstillet i Danmark."
+
+#: includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Besøg Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Foreslå en funktion eller rapporter en fejl"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Feedback åbner vores offentlige roadmap på plugins.lynbro.dk i en ny fane – "
+"intet sendes fra dit site."
+
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on "
+"this site)."
+msgstr ""
+"Delte Lynbro-komponenter v%1$s, leveret af %2$s (nyeste af %3$d versioner på "
+"dette websted)."
+
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Gør %s sit arbejde?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Du har brugt det i et par uger nu. Hvis det virker for dig, hjælper en kort "
+"anmeldelse på WordPress.org andre med at finde det – ærlige anmeldelser er "
+"velkomne, også de kritiske."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Du har brugt det i et par uger nu. Fortæl os på vores offentlige roadmap, om "
+"det virker for dig – eller om noget mangler. Det er sådan, vi beslutter, "
+"hvad vi bygger næste gang."
+
+#: includes/lynbro-core/lynbro-core.php:1361
+msgid "Write a review"
+msgstr "Skriv en anmeldelse"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(åbner i en ny fane)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Giv feedback"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Måske senere"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Spørg ikke igen"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Virker noget ikke? Få hjælp"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce er aktivt"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "et formular-plugin er aktivt"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "webstedet er sat op til Danmark"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "kommentarer er åbne"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "sporingstags er aktive"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "besøgende kan oprette konti"
+
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Foreslået, fordi %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Forslag til dette websted"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Skjul forslag"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Andre Lynbro-plugins, der passer til det, webstedet bruger. Intet "
+"installeres, medmindre du klikker."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Alle Lynbro-plugins"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent "
+"anywhere."
+msgstr ""
+"Udvalgt ud fra det, webstedet allerede bruger – læst her på webstedet, intet "
+"sendes nogen steder hen."
+
+#: includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Værktøjer"
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Eksportér dette plugins indstillinger som en JSON-sikkerhedskopi, eller "
+"nulstil dem til standardindstillinger. 100% lokalt – intet forlader dit "
+"websted."
+
+#: includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Eksportér indstillinger (JSON)"
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Nulstil alle indstillinger til standardværdier?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Nulstil til standardindstillinger"
+
+#: includes/options.php:278
+msgid "Enter an address for the login page."
+msgstr "Angiv en adresse til login-siden."
+
+#: includes/options.php:281
+msgid ""
+"Use at least three characters — a one-letter address is guessed in seconds."
+msgstr ""
+"Brug mindst tre tegn – en adresse med ét bogstav kan gættes på få sekunder."
+
+#: includes/options.php:284
+msgid "That address is too long. Keep it under 64 characters."
+msgstr "Den adresse er for lang. Hold den under 64 tegn."
+
+#: includes/options.php:287
+msgid ""
+"Use lower-case letters, numbers and hyphens only, and do not start or end "
+"with a hyphen."
+msgstr ""
+"Brug kun små bogstaver, tal og bindestreger, og start eller slut ikke med en "
+"bindestreg."
+
+#: includes/options.php:291
+#, php-format
+msgid ""
+"%s is reserved by WordPress. Pick a different address, or the login page "
+"will be a 404."
+msgstr ""
+"%s er reserveret af WordPress. Vælg en anden adresse, ellers bliver login-"
+"siden en 404-fejl."
+
+#: includes/options.php:325
+#, php-format
+msgid ""
+"You already have a page or post at /%s/. The login page would never be "
+"reached."
+msgstr ""
+"Du har allerede en side eller et indlæg på /%s/. Login-siden ville aldrig "
+"blive nået."
+
+#: includes/options.php:330
+#, php-format
+msgid "A category or tag already uses /%s/. Pick a different address."
+msgstr "En kategori eller et tag bruger allerede /%s/. Vælg en anden adresse."
+
+#: includes/options.php:454
+msgid ""
+"A forwarded address is only read from a proxy you name. Add your proxy's "
+"address under \"Your proxy\" and choose that option again."
+msgstr ""
+"En videresendt adresse læses kun fra en proxy, du angiver. Tilføj din proxys "
+"adresse under \"Din proxy\", og vælg den mulighed igen."
+
+#: includes/options.php:492
+#, php-format
+msgid ""
+"Refusing blocked usernames was left switched off: your own account is called "
+"%s, and turning it on would lock you out at the next sign-in. Rename the "
+"account first, or take that name off the list."
+msgstr ""
+"Afvisning af blokerede brugernavne blev efterladt slået fra: din egen konto "
+"hedder %s, og hvis du slår det til, bliver du låst ude ved næste login. "
+"Omdøb kontoen først, eller fjern navnet fra listen."
+
+#: includes/recovery.php:87
+#, php-format
+msgid "The sign-in address is now %s. wp-login.php no longer shows the form."
+msgstr "Login-adressen er nu %s. wp-login.php viser ikke længere formularen."
+
+#: includes/recovery.php:88
+msgid "The sign-in address is back to wp-login.php."
+msgstr "Login-adressen er tilbage på wp-login.php."
+
+#: includes/recovery.php:129
+#, php-format
+msgid "[%s] The sign-in address has changed"
+msgstr "[%s] Login-adressen er ændret"
+
+#: includes/recovery.php:133
+msgid ""
+"The WordPress sign-in page on this site has been moved. From now on it "
+"answers here:"
+msgstr ""
+"WordPress' login-side på dette websted er blevet flyttet. Fra nu af svarer "
+"den her:"
+
+#: includes/recovery.php:137
+msgid "Save this address. wp-login.php no longer shows the sign-in form."
+msgstr "Gem denne adresse. wp-login.php viser ikke længere loginformularen."
+
+#: includes/recovery.php:139
+msgid ""
+"If you ever cannot get in, add this one line to wp-config.php and the sign-"
+"in page goes back to where WordPress put it. No settings are lost:"
+msgstr ""
+"Hvis du nogensinde ikke kan logge ind, så tilføj denne ene linje til wp-"
+"config.php, og login-siden går tilbage til det sted, WordPress satte den. "
+"Ingen indstillinger går tabt:"
+
+#: includes/recovery.php:143
+msgid ""
+"The WordPress sign-in page on this site is no longer hidden. It answers at "
+"its usual address again:"
+msgstr ""
+"WordPress' login-side på dette websted er ikke længere skjult. Den svarer "
+"igen på sin sædvanlige adresse:"
+
+#: includes/recovery.php:148
+msgid ""
+"This message was sent by Lynbro Login Guard, from your own site. Nothing was "
+"sent anywhere else. You can switch these messages off in the plugin settings."
+msgstr ""
+"Denne besked blev sendt af Lynbro Login Guard fra dit eget websted. Intet "
+"blev sendt andre steder hen. Du kan slå disse beskeder fra i plugin-"
+"indstillingerne."
+
+#: includes/slug.php:501
+msgid ""
+"Something asked for wp-login.php, which is no longer the sign-in address. "
+"Further visits from this address are not recorded for an hour."
+msgstr ""
+"Noget anmodede om wp-login.php, som ikke længere er login-adressen. "
+"Yderligere besøg fra denne adresse logges ikke i en time."
+
+#: includes/twofactor.php:185
+msgid "Code from your authenticator app"
+msgstr "Kode fra din autentificeringsapp"
+
+#: includes/twofactor.php:191
+msgid ""
+"Six digits from the app. If you cannot reach it, type one of your recovery "
+"codes instead — each one works once."
+msgstr ""
+"Seks cifre fra appen. Hvis du ikke kan få fat i den, så indtast en af dine "
+"gendannelseskoder i stedet – hver kode kan kun bruges én gang."
+
+#: includes/twofactor.php:195
+msgid "Continue"
+msgstr "Fortsæt"
+
+#: includes/twofactor.php:201
+#, php-format
+msgid "&larr; Go to %s"
+msgstr "&larr; Gå til %s"
+
+#: includes/twofactor.php:244
+msgid ""
+"The password was right but the two-factor code was not. The code may simply "
+"be stale — they last thirty seconds."
+msgstr ""
+"Adgangskoden var korrekt, men to-faktor-koden var det ikke. Koden er måske "
+"bare forældet – de gælder i tredive sekunder."
+
+#: includes/twofactor.php:250
+msgid "Wrong code."
+msgstr "Forkert kode."
+
+#: includes/twofactor.php:252
+msgid ""
+"<strong>Error:</strong> That code did not work. Codes change every thirty "
+"seconds — try the current one."
+msgstr ""
+"<strong>Fejl:</strong> Den kode virkede ikke. Koder skifter hvert tredive "
+"sekund – prøv den aktuelle kode."
+
+#: includes/twofactor.php:267
+msgid "Signed in with a recovery code, which has now been used up."
+msgstr "Logget ind med en gendannelseskode, som nu er brugt op."
+
+#: includes/twofactor.php:268
+msgid "Signed in with a code from the authenticator app."
+msgstr "Logget ind med en kode fra autentificeringsappen."
+
+#: includes/twofactor.php:399
+msgid ""
+"This account uses two-factor sign-in, which XML-RPC cannot ask for. Use an "
+"application password instead."
+msgstr ""
+"Denne konto bruger to-faktor-login, som XML-RPC ikke kan bede om. Brug i "
+"stedet en app-adgangskode."
+
+#: includes/twofactor.php:454
+#, php-format
+msgid "Two-factor sign-in was switched off for this account by %s."
+msgstr "To-faktor-login blev slået fra for denne konto af %s."
+
+#: includes/twofactor.php:457
+msgid "Two-factor sign-in was switched off for this account."
+msgstr "To-faktor-login blev slået fra for denne konto."
+
+#. Plugin Name of the plugin
+#: lynbro-login-guard.php
+msgid "Lynbro Login Guard"
+msgstr "Lynbro Login Guard"
+
+#. Plugin URI of the plugin
+#: lynbro-login-guard.php
+msgid "https://plugins.lynbro.dk/lynbro-login-guard"
+msgstr "https://plugins.lynbro.dk/lynbro-login-guard"
+
+#. Description of the plugin
+#: lynbro-login-guard.php
+msgid ""
+"Move wp-login.php to an address you choose, limit failed sign-ins and add "
+"app-based two-factor. Everything runs on your own server, every block says "
+"why, and one line in wp-config.php always gets you back in."
+msgstr ""
+"Flyt wp-login.php til en adresse, du vælger, begræns mislykkede logins og "
+"tilføj app-baseret to-faktor. Alt kører på din egen server, hver blok "
+"fortæller hvorfor, og én linje i wp-config.php giver dig altid adgang igen."
+
+#. Author of the plugin
+#: lynbro-login-guard.php
+msgid "Lynbro"
+msgstr "Lynbro"
+
+#. Author URI of the plugin
+#: lynbro-login-guard.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+#~ msgid "— Login Guard settings"
+#~ msgstr "– Login Guard-indstillinger"
+
+#~ msgid "— Login Guard journal"
+#~ msgstr "– Login Guard-journal"
+
+#~ msgid ""
+#~ "Our growing suite of free, privacy-first plugins. Already-installed ones "
+#~ "are marked."
+#~ msgstr ""
+#~ "Vores voksende udvalg af gratis, privatlivsfokuserede plugins. Allerede "
+#~ "installerede er markeret."
+
+#~ msgid "Install"
+#~ msgstr "Installer"
