@@ -120,8 +120,9 @@ site, for as long as you have the plugin.
 
 == External Services ==
 
-This plugin's own features do not connect to any external service. Nothing is sent anywhere,
-and no code, font, script or image is loaded from another server.
+The sign-in protection itself does not connect to any external service, and no code,
+font, script or image is loaded from another server. The one request this plugin
+makes, from the shared Lynbro "Our plugins" screen, is described at the end of this section.
 
 Two things are worth naming because they look like exceptions and are not:
 
