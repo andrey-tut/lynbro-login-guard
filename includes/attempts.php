@@ -28,7 +28,9 @@ defined( 'ABSPATH' ) || exit;
  * @return WP_Error
  */
 function lynbro_login_guard_refuse( $code, $detail ) {
-	return new WP_Error( 'lynbro_login_guard_' . $code, wp_kses_post( $detail ) );
+	$detail = wp_kses_post( $detail );
+	lynbro_login_guard_screen_message( $detail );
+	return new WP_Error( 'lynbro_login_guard_' . $code, $detail );
 }
 
 /**

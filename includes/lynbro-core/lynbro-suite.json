@@ -154,7 +154,7 @@
       "icon": "♿",
       "tagline": "Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No overlay, no page limit.",
       "menu_position": 40,
-      "wporg": false,
+      "wporg": true,
       "fits": [
         "woocommerce"
       ]
@@ -285,6 +285,17 @@
       "tagline": "Comparison tables, price calculators and server-coloured code, in your theme's colours.",
       "menu_position": 71,
       "wporg": false
+    },
+    {
+      "slug": "lynbro-variation-swatches",
+      "name": "Variation Swatches",
+      "icon": "🎨",
+      "tagline": "Colour, image and button swatches that know which combinations exist at any variation count — plus a size-quantity grid.",
+      "menu_position": 44,
+      "wporg": false,
+      "fits": [
+        "woocommerce"
+      ]
     }
   ]
 }

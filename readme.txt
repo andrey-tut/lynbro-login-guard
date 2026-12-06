@@ -4,7 +4,7 @@ Tags: hide login, login security, two factor, limit login attempts, brute force
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.3.2
+Stable tag: 0.3.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -302,6 +302,9 @@ each address so its log names the same reason.
 
 == Changelog ==
 
+= 0.3.3 =
+* "Too many attempts — try again in N minutes" and "That code did not work" now stay on the sign-in screen when the site also has a snippet that replaces every sign-in error with one sentence (a common hardening tip). Before, a locked-out owner saw "wrong username or password" and kept typing the right one. Every other message is left as the snippet wants it.
+
 = 0.3.2 =
 * Translations ship with the plugin: Danish, Ukrainian, Polish and Russian. Until WordPress.org has a language pack for Lynbro Login Guard, these are used, so a Danish admin sees the screens in Danish.
 * "Our plugins": Lynbro Login Guard is shown as available on WordPress.org, and newer Lynbro plugins are listed.
@@ -330,7 +333,7 @@ each address so its log names the same reason.
 
 = 0.2.1 =
 * Shared Lynbro admin 1.1.0: after two weeks of use and a first success (for example settings saved), this plugin's own screen asks once, politely and without stars, whether it is doing its job. Answers are per user: "Maybe later" or "Don't ask again", and only one Lynbro plugin asks in any 30 days.
-* A small "Suggested for this site" block under the plugin's main screen lists Lynbro plugins that fit what the site already uses (WooCommerce, forms, a Danish setup …), with the reason. It can be hidden; nothing installs on its own and nothing is sent anywhere.
+* A small "Suggested for this site" block under the plugin's main screen lists Lynbro plugins that fit what the site already uses (WooCommerce, forms, a Danish setup …), with the reason. It can be hidden; nothing installs on its own, and the block makes no request of its own.
 * Tab labels on Lynbro screens meet WCAG AA contrast.
 * Lynbro admin screens now read the plugin's bundled translations (languages/) when WordPress has no language pack for it, so a Danish admin sees Danish instead of English.
 

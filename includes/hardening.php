@@ -61,6 +61,52 @@ function lynbro_login_guard_uniform_login_errors( $errors ) {
 add_filter( 'wp_login_errors', 'lynbro_login_guard_uniform_login_errors', 20 );
 
 /**
+ * Sentences this plugin put on the sign-in screen during this request.
+ *
+ * @param string|null $message A sentence to remember; null only reads.
+ * @param bool        $reset   Forget what was remembered (tests, long-running workers).
+ * @return string[]
+ */
+function lynbro_login_guard_screen_message( $message = null, $reset = false ) {
+	static $messages = array();
+	if ( $reset ) {
+		$messages = array();
+	}
+	if ( null !== $message && '' !== (string) $message && ! in_array( (string) $message, $messages, true ) ) {
+		$messages[] = (string) $message;
+	}
+	return $messages;
+}
+
+/**
+ * Keep "Too many attempts" and "That code did not work" on screen when a
+ * site-wide snippet replaces every sign-in error with one sentence.
+ *
+ * add_filter( 'login_errors', fn() => 'Wrong login' ) is one of the most copied
+ * hardening tips. It also swallows the lockout and the two-factor messages, so
+ * a locked-out owner keeps typing the right password for twenty minutes, and a
+ * stale authenticator code reads as a wrong password. Neither sentence says
+ * whether an account exists, so they are put back; every other message stays
+ * as the snippet wants it.
+ *
+ * @param string $errors Error markup about to be shown.
+ * @return string
+ */
+function lynbro_login_guard_keep_own_errors( $errors ) {
+	$own = lynbro_login_guard_screen_message();
+	if ( ! $own ) {
+		return $errors;
+	}
+	foreach ( $own as $message ) {
+		if ( false !== strpos( (string) $errors, $message ) ) {
+			return $errors;
+		}
+	}
+	return '<p>' . implode( '</p><p>', $own ) . '</p>';
+}
+add_filter( 'login_errors', 'lynbro_login_guard_keep_own_errors', PHP_INT_MAX );
+
+/**
  * The lost-password screen confirms which addresses have accounts.
  *
  * Core answers "There is no account with that username or email address",

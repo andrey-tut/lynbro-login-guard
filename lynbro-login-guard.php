@@ -3,7 +3,7 @@
  * Plugin Name:       Lynbro Login Guard
  * Plugin URI:        https://plugins.lynbro.dk/lynbro-login-guard
  * Description:       Move wp-login.php to an address you choose, limit failed sign-ins and add app-based two-factor. Everything runs on your own server, every block says why, and one line in wp-config.php always gets you back in.
- * Version:           0.3.2
+ * Version:           0.3.3
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            Lynbro
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LYNBRO_LOGIN_GUARD_VERSION', '0.3.2' );
+define( 'LYNBRO_LOGIN_GUARD_VERSION', '0.3.3' );
 define( 'LYNBRO_LOGIN_GUARD_FILE', __FILE__ );
 define( 'LYNBRO_LOGIN_GUARD_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LYNBRO_LOGIN_GUARD_URL', plugin_dir_url( __FILE__ ) );

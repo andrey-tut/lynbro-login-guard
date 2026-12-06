@@ -250,6 +250,7 @@ function lynbro_login_guard_validate_challenge() {
 		do_action( 'wp_login_failed', $user->user_login, new WP_Error( 'lynbro_login_guard_2fa', __( 'Wrong code.', 'lynbro-login-guard' ) ) );
 
 		$error = new WP_Error( 'lynbro_login_guard_2fa', __( '<strong>Error:</strong> That code did not work. Codes change every thirty seconds — try the current one.', 'lynbro-login-guard' ) );
+		lynbro_login_guard_screen_message( $error->get_error_message() );
 		lynbro_login_guard_render_challenge( $user, $error );
 		exit;
 	}
