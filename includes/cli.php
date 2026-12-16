@@ -148,6 +148,57 @@ class Lynbro_Login_Guard_CLI {
 	}
 
 	/**
+	 * Copy the settings, lists and running lockouts of Limit Login Attempts.
+	 *
+	 * Works for the original Limit Login Attempts and for Limit Login Attempts
+	 * Reloaded. Nothing of theirs is changed; deactivate it afterwards.
+	 *
+	 * ## OPTIONS
+	 *
+	 * [--dry-run]
+	 * : Only print what would be copied.
+	 *
+	 * ## EXAMPLES
+	 *
+	 *     wp lynbro-login-guard import-lla --dry-run
+	 *     wp lynbro-login-guard import-lla
+	 *
+	 * @param array<int,string>    $args       Positional arguments.
+	 * @param array<string,string> $assoc_args Flags.
+	 * @return void
+	 * @subcommand import-lla
+	 */
+	public function import_lla( $args, $assoc_args ) {
+		if ( ! lynbro_login_guard_lla_found() ) {
+			WP_CLI::error( 'Limit Login Attempts has nothing stored on this site.' );
+		}
+		if ( ! empty( $assoc_args['dry-run'] ) ) {
+			$plan = lynbro_login_guard_lla_plan();
+			foreach ( lynbro_login_guard_lla_plan_lines( $plan ) as $line ) {
+				WP_CLI::line( $line );
+			}
+			foreach ( $plan['notes'] as $note ) {
+				WP_CLI::warning( $note );
+			}
+			return;
+		}
+		$result = lynbro_login_guard_import_lla();
+		if ( '' !== $result['error'] ) {
+			WP_CLI::error( $result['error'] );
+		}
+		foreach ( $result['lines'] as $line ) {
+			WP_CLI::line( $line );
+		}
+		foreach ( $result['notes'] as $note ) {
+			WP_CLI::warning( $note );
+		}
+		if ( '' !== lynbro_login_guard_lla_active() ) {
+			WP_CLI::warning( 'Limit Login Attempts is still active: deactivate it, or every failed sign-in is counted twice.' );
+		}
+		WP_CLI::success( 'Copied from Limit Login Attempts.' );
+	}
+
+	/**
 	 * Show what the guards are currently doing.
 	 *
 	 * ## EXAMPLES

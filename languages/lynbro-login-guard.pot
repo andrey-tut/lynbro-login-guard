@@ -1,14 +1,14 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the lynbro-login-guard 0.3.1 package.
+# This file is distributed under the same license as the lynbro-login-guard 0.4.0 package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: lynbro-login-guard 0.3.1\n"
+"Project-Id-Version: lynbro-login-guard 0.4.0\n"
 "Report-Msgid-Bugs-To: https://soge.dk\n"
-"POT-Creation-Date: 2026-11-18 05:49+0100\n"
+"POT-Creation-Date: 2026-12-15 15:20+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -28,103 +28,103 @@ msgstr ""
 msgid "Login Guard"
 msgstr ""
 
-#: admin/dashboard.php:42
+#: admin/dashboard.php:43
 msgid "Your sign-in address"
 msgstr ""
 
-#: admin/dashboard.php:45
+#: admin/dashboard.php:46
 msgid "Bookmark it. This is the only address that shows the sign-in form."
 msgstr ""
 
-#: admin/dashboard.php:50
+#: admin/dashboard.php:51
 msgid "If you ever cannot get in"
 msgstr ""
 
-#: admin/dashboard.php:52
+#: admin/dashboard.php:53
 msgid ""
 "Add this one line to wp-config.php. Every guard in this plugin switches off, "
 "the sign-in page goes back to where WordPress put it, and not one setting is "
 "lost. Take the line out again when you are back in."
 msgstr ""
 
-#: admin/dashboard.php:59
+#: admin/dashboard.php:60
 #, php-format
 msgid "On this install that file is at %s."
 msgstr ""
 
-#: admin/dashboard.php:65
+#: admin/dashboard.php:66
 msgid ""
 "With WP-CLI: wp lynbro-login-guard url prints the address, and wp lynbro-"
 "login-guard off puts the page back."
 msgstr ""
 
-#: admin/dashboard.php:72
+#: admin/dashboard.php:73
 #, php-format
 msgid ""
 "Whenever the address changes, it is also e-mailed to %s from your own site."
 msgstr ""
 
-#: admin/dashboard.php:81
+#: admin/dashboard.php:82
 msgid "The last seven days"
 msgstr ""
 
-#: admin/dashboard.php:83
+#: admin/dashboard.php:84
 msgid ""
 "Nothing to report yet. Once anything is refused or held out, it shows up "
 "here and in the journal, with the reason."
 msgstr ""
 
-#: admin/dashboard.php:95
+#: admin/dashboard.php:96
 msgid "Open the journal"
 msgstr ""
 
-#: admin/dashboard.php:102
+#: admin/dashboard.php:103
 msgid "Currently held out"
 msgstr ""
 
-#: admin/dashboard.php:104
+#: admin/dashboard.php:105
 msgid ""
 "Nobody. Every lockout ends on its own; this list is only what has not run "
 "out yet."
 msgstr ""
 
-#: admin/dashboard.php:109
+#: admin/dashboard.php:110
 msgid "Address or username"
 msgstr ""
 
-#: admin/dashboard.php:110 admin/log-page.php:87
+#: admin/dashboard.php:111 admin/log-page.php:87
 msgid "Why"
 msgstr ""
 
-#: admin/dashboard.php:111
+#: admin/dashboard.php:112
 msgid "Ends in"
 msgstr ""
 
-#: admin/dashboard.php:124
+#: admin/dashboard.php:125
 msgid "username"
 msgstr ""
 
-#: admin/dashboard.php:125
+#: admin/dashboard.php:126
 msgid "address"
 msgstr ""
 
-#: admin/dashboard.php:132
+#: admin/dashboard.php:133
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
 msgstr[0] ""
 msgstr[1] ""
 
-#: admin/dashboard.php:140
+#: admin/dashboard.php:141
 msgid "Let them back in"
 msgstr ""
 
-#: admin/dashboard.php:181 admin/profile.php:32 admin/settings.php:281
+#: admin/dashboard.php:182 admin/profile.php:32 admin/settings.php:281
 #: includes/twofactor.php:175
 msgid "Two-factor sign-in"
 msgstr ""
 
-#: admin/dashboard.php:187
+#: admin/dashboard.php:188
 #, php-format
 msgid ""
 "Required for: %s. Accounts in those roles are taken to their profile to set "
@@ -132,41 +132,42 @@ msgid ""
 "switched it on."
 msgstr ""
 
-#: admin/dashboard.php:193
+#: admin/dashboard.php:194
 msgid ""
 "Offered to everybody, required of nobody. Each person turns it on from their "
 "own profile."
 msgstr ""
 
-#: admin/dashboard.php:197
+#: admin/dashboard.php:198
 msgid "Nobody has set it up yet."
 msgstr ""
 
-#: admin/dashboard.php:207
+#: admin/dashboard.php:208
 #, php-format
 msgid "Set up by: %s"
 msgstr ""
 
-#: admin/dashboard.php:215
+#: admin/dashboard.php:216
 msgid "Set up your own"
 msgstr ""
 
-#: admin/dashboard.php:239 admin/dashboard.php:298 admin/log-page.php:206
+#: admin/dashboard.php:244 admin/dashboard.php:303 admin/dashboard.php:374
+#: admin/log-page.php:206
 msgid "You do not have permission to do that."
 msgstr ""
 
-#: admin/dashboard.php:251 admin/log-page.php:218
+#: admin/dashboard.php:256 admin/log-page.php:218
 #, php-format
 msgid ""
 "%s can sign in again, and the failures that caused the block have been "
 "forgotten."
 msgstr ""
 
-#: admin/dashboard.php:271
+#: admin/dashboard.php:276
 msgid "Moving over from WPS Hide Login"
 msgstr ""
 
-#: admin/dashboard.php:276
+#: admin/dashboard.php:281
 #, php-format
 msgid ""
 "WPS Hide Login keeps your sign-in page at %s. Use the same address here, and "
@@ -174,15 +175,44 @@ msgid ""
 "changed; deactivate it afterwards."
 msgstr ""
 
-#: admin/dashboard.php:284
+#: admin/dashboard.php:289
 msgid "Use this address"
 msgstr ""
 
-#: admin/dashboard.php:310
+#: admin/dashboard.php:315
 #, php-format
 msgid ""
 "Done: the sign-in page answers at %s, as before. Now deactivate WPS Hide "
 "Login under Plugins."
+msgstr ""
+
+#: admin/dashboard.php:336
+msgid "Moving over from Limit Login Attempts"
+msgstr ""
+
+#: admin/dashboard.php:341
+#, php-format
+msgid ""
+"%s has settings stored on this site. Copy them here in one click; nothing of "
+"it is changed, and you deactivate it afterwards."
+msgstr ""
+
+#: admin/dashboard.php:358
+msgid "Copy these settings"
+msgstr ""
+
+#: admin/dashboard.php:359
+msgid "Do not offer this again"
+msgstr ""
+
+#: admin/dashboard.php:385
+msgid "Copied from Limit Login Attempts."
+msgstr ""
+
+#: admin/dashboard.php:387
+msgid ""
+"Now deactivate Limit Login Attempts under Plugins: while both run, every "
+"failed sign-in is counted twice."
 msgstr ""
 
 #: admin/log-page.php:39
@@ -271,7 +301,7 @@ msgstr ""
 msgid "Overview"
 msgstr ""
 
-#: admin/menu.php:57 lynbro-login-guard.php:169
+#: admin/menu.php:57 lynbro-login-guard.php:170
 msgid "Settings"
 msgstr ""
 
@@ -331,6 +361,14 @@ msgid ""
 "WPS Hide Login is active as well. Two plugins moving the same page take "
 "turns answering it — deactivate WPS Hide Login once you have copied its "
 "address here."
+msgstr ""
+
+#: admin/menu.php:232
+#, php-format
+msgid ""
+"%s is active as well, so every failed sign-in is counted by both and "
+"visitors are locked out sooner than either plugin says. Copy its settings "
+"here, then deactivate it."
 msgstr ""
 
 #: admin/network.php:46 admin/network.php:90
@@ -930,68 +968,68 @@ msgstr ""
 msgid "This page reached your server from %1$s; the plugin counts you as %2$s."
 msgstr ""
 
-#: includes/attempts.php:62
+#: includes/attempts.php:64
 #, php-format
 msgid "This address is on your deny list (%s)."
 msgstr ""
 
-#: includes/attempts.php:77
+#: includes/attempts.php:79
 #, php-format
 msgid "You listed %s as a name that never signs in to this site."
 msgstr ""
 
-#: includes/attempts.php:99
+#: includes/attempts.php:101
 #, php-format
 msgid "%d minute left"
 msgid_plural "%d minutes left"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/attempts.php:105
+#: includes/attempts.php:107
 #, php-format
 msgid "<strong>Too many attempts.</strong> Try again in %d minute."
 msgid_plural "<strong>Too many attempts.</strong> Try again in %d minutes."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/attempts.php:141
+#: includes/attempts.php:143
 msgid "<strong>Error:</strong> Sign-in is not available from here."
 msgstr ""
 
-#: includes/attempts.php:220
+#: includes/attempts.php:222
 msgid "The username or the password was wrong."
 msgstr ""
 
-#: includes/attempts.php:241
+#: includes/attempts.php:243
 #, php-format
 msgid "%1$d failed sign-ins from this address within %2$d minutes."
 msgstr ""
 
-#: includes/attempts.php:255
+#: includes/attempts.php:257
 #, php-format
 msgid ""
 "%1$d failed sign-ins from this address in %2$d minutes, so it is held out "
 "for %3$d minutes."
 msgstr ""
 
-#: includes/attempts.php:274
+#: includes/attempts.php:276
 #, php-format
 msgid ""
 "%1$d failed sign-ins for this username within %2$d minutes, from any address."
 msgstr ""
 
-#: includes/attempts.php:288
+#: includes/attempts.php:290
 #, php-format
 msgid ""
 "%1$d failed sign-ins for this username in %2$d minutes, so it is held out "
 "for %3$d minutes."
 msgstr ""
 
-#: includes/attempts.php:319
+#: includes/attempts.php:321
 msgid "Signed in successfully."
 msgstr ""
 
-#: includes/blocks.php:194
+#: includes/blocks.php:243
 msgid "You lifted this block by hand."
 msgstr ""
 
@@ -1011,14 +1049,14 @@ msgstr ""
 msgid "<strong>Error:</strong> The username or password is not right."
 msgstr ""
 
-#: includes/hardening.php:106
+#: includes/hardening.php:152
 msgid ""
 "A password reset was asked for an account that does not exist. The visitor "
 "was shown the same screen a real account gets, so the form cannot be used to "
 "find out which accounts exist."
 msgstr ""
 
-#: includes/hardening.php:166
+#: includes/hardening.php:212
 msgid "Sorry, you are not allowed to list users."
 msgstr ""
 
@@ -1046,6 +1084,104 @@ msgid ""
 "Lynbro Anti-Spam is installed but is not set to guard the sign-in form. "
 "Switching that on in its settings adds hidden-field and timing checks to "
 "what Login Guard already does."
+msgstr ""
+
+#: includes/integrations/limit-login-attempts.php:310
+msgid ""
+"Limit Login Attempts read the visitor's address from a forwarded header sent "
+"by anyone. Login Guard believes that header only from a proxy you name, so "
+"the address source was not copied: if the site is behind a proxy or load "
+"balancer, name it under Settings → \"Your proxy\"."
+msgstr ""
+
+#: includes/integrations/limit-login-attempts.php:332
+#, php-format
+msgid ""
+"Not added to the refused usernames, because they are administrator accounts "
+"on this site and refusing them would lock those people out: %s"
+msgstr ""
+
+#: includes/integrations/limit-login-attempts.php:340
+#, php-format
+msgid "Not understood as an address or range, so left out: %s"
+msgstr ""
+
+#: includes/integrations/limit-login-attempts.php:349
+#, php-format
+msgid ""
+"Always-allowed usernames are not copied (%s): a name is something anybody "
+"can type. To let a person through every time, add the address they sign in "
+"from to the allowed addresses instead."
+msgstr ""
+
+#: includes/integrations/limit-login-attempts.php:369
+#, php-format
+msgid ""
+"%d running lockout is stored under a scrambled or shortened address and "
+"cannot be carried over; it ends on its own."
+msgid_plural ""
+"%d running lockouts are stored under scrambled or shortened addresses and "
+"cannot be carried over; they end on their own."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/integrations/limit-login-attempts.php:375
+msgid ""
+"Limit Login Attempts Reloaded is connected to its cloud service. Rules kept "
+"there are not stored on this site and cannot be read from here; copy the "
+"ones you need from your account there."
+msgstr ""
+
+#: includes/integrations/limit-login-attempts.php:392
+#, php-format
+msgid ""
+"Limit: %1$d failed sign-ins from one address within %2$d minutes, then a "
+"%3$d-minute lockout."
+msgstr ""
+
+#: includes/integrations/limit-login-attempts.php:400
+#, php-format
+msgid "Repeat offenders wait longer each time, up to %d minutes."
+msgstr ""
+
+#: includes/integrations/limit-login-attempts.php:405
+msgid "The visitor's address is read from Cloudflare."
+msgstr ""
+
+#: includes/integrations/limit-login-attempts.php:409
+#, php-format
+msgid "%d address always allowed."
+msgid_plural "%d addresses always allowed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/integrations/limit-login-attempts.php:411
+#, php-format
+msgid "%d address always refused."
+msgid_plural "%d addresses always refused."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/integrations/limit-login-attempts.php:413
+#, php-format
+msgid "%d username refused."
+msgid_plural "%d usernames refused."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/integrations/limit-login-attempts.php:415
+#, php-format
+msgid "%d lockout still running, kept until it ends."
+msgid_plural "%d lockouts still running, each kept until it ends."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/integrations/limit-login-attempts.php:448
+msgid "Limit Login Attempts has nothing stored on this site."
+msgstr ""
+
+#: includes/integrations/limit-login-attempts.php:471
+msgid "Carried over from Limit Login Attempts."
 msgstr ""
 
 #: includes/integrations/wps-hide-login.php:79
@@ -1727,26 +1863,26 @@ msgid ""
 "seconds — try the current one."
 msgstr ""
 
-#: includes/twofactor.php:267
+#: includes/twofactor.php:268
 msgid "Signed in with a recovery code, which has now been used up."
 msgstr ""
 
-#: includes/twofactor.php:268
+#: includes/twofactor.php:269
 msgid "Signed in with a code from the authenticator app."
 msgstr ""
 
-#: includes/twofactor.php:399
+#: includes/twofactor.php:400
 msgid ""
 "This account uses two-factor sign-in, which XML-RPC cannot ask for. Use an "
 "application password instead."
 msgstr ""
 
-#: includes/twofactor.php:454
+#: includes/twofactor.php:455
 #, php-format
 msgid "Two-factor sign-in was switched off for this account by %s."
 msgstr ""
 
-#: includes/twofactor.php:457
+#: includes/twofactor.php:458
 msgid "Two-factor sign-in was switched off for this account."
 msgstr ""
 

@@ -224,6 +224,15 @@ function lynbro_login_guard_status_lines() {
 		);
 	}
 
+	$lla = lynbro_login_guard_lla_active();
+	if ( '' !== $lla && lynbro_login_guard_option( 'limit_attempts' ) ) {
+		$lines[] = array(
+			'tone' => 'warn',
+			/* translators: %s: plugin name, "Limit Login Attempts" or "Limit Login Attempts Reloaded". */
+			'text' => sprintf( __( '%s is active as well, so every failed sign-in is counted by both and visitors are locked out sooner than either plugin says. Copy its settings here, then deactivate it.', 'lynbro-login-guard' ), $lla ),
+		);
+	}
+
 	$note = lynbro_login_guard_antispam_note();
 	if ( '' !== $note ) {
 		$lines[] = array( 'tone' => 'info', 'text' => $note );

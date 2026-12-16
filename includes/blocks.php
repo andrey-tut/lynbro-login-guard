@@ -154,6 +154,55 @@ function lynbro_login_guard_block( $type, $subject, $reason ) {
 }
 
 /**
+ * Hold a subject out until a given moment.
+ *
+ * Used when a lockout started elsewhere (another plugin we are replacing) is
+ * carried over: it keeps its own end time instead of starting a fresh one. An
+ * existing lockout that ends later is left as it is.
+ *
+ * @param string $type    'ip' or 'user'.
+ * @param string $subject The address or username.
+ * @param int    $until   Unix time the lockout ends.
+ * @param string $reason  The sentence shown in the journal and on screen.
+ * @return bool Whether a lockout was written.
+ */
+function lynbro_login_guard_block_until( $type, $subject, $until, $reason ) {
+	$subject = strtolower( trim( (string) $subject ) );
+	$until   = (int) $until;
+	if ( '' === $subject || $until <= time() ) {
+		return false;
+	}
+	$type    = 'user' === $type ? 'user' : 'ip';
+	$expires = gmdate( 'Y-m-d H:i:s', $until );
+
+	global $wpdb;
+	$table = lynbro_login_guard_blocks_table();
+	// phpcs:disable WordPress.DB.DirectDatabaseQuery -- own table name; every value is prepared.
+	$previous = $wpdb->get_row(
+		$wpdb->prepare( "SELECT * FROM %i WHERE subject_type = %s AND subject = %s", $table, $type, $subject )
+	);
+	if ( $previous && strtotime( $previous->expires_at . ' UTC' ) >= $until ) {
+		return false;
+	}
+	$data   = array(
+		'subject_type' => $type,
+		'subject'      => substr( $subject, 0, 200 ),
+		'created_at'   => current_time( 'mysql', true ),
+		'expires_at'   => $expires,
+		'strikes'      => $previous ? (int) $previous->strikes : 1,
+		'reason'       => (string) $reason,
+	);
+	$format = array( '%s', '%s', '%s', '%s', '%d', '%s' );
+	if ( $previous ) {
+		$wpdb->update( $table, $data, array( 'id' => (int) $previous->id ), $format, array( '%d' ) );
+	} else {
+		$wpdb->insert( $table, $data, $format );
+	}
+	// phpcs:enable
+	return true;
+}
+
+/**
  * Lift a lockout, and forget the failures that caused it.
  *
  * Clearing the counter matters: lifting a block while the failures that

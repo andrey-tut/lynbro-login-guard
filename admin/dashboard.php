@@ -37,6 +37,7 @@ function lynbro_login_guard_render_dashboard() {
 		?>
 
 		<?php lynbro_login_guard_render_wps_offer(); ?>
+		<?php lynbro_login_guard_render_lla_offer(); ?>
 
 		<div class="lynbro-section lynbro-lg-address">
 			<h2><?php esc_html_e( 'Your sign-in address', 'lynbro-login-guard' ); ?></h2>
@@ -231,6 +232,10 @@ function lynbro_login_guard_handle_dashboard_actions() {
 		lynbro_login_guard_handle_wps_import();
 		return;
 	}
+	if ( 'import_lla' === $action || 'dismiss_lla' === $action ) {
+		lynbro_login_guard_handle_lla_import( $action );
+		return;
+	}
 	if ( 'unblock' !== $action ) {
 		return;
 	}
@@ -312,4 +317,74 @@ function lynbro_login_guard_handle_wps_import() {
 		),
 		'success'
 	);
+}
+
+/**
+ * Offer to copy what Limit Login Attempts has stored, showing exactly what.
+ *
+ * @return void
+ */
+function lynbro_login_guard_render_lla_offer() {
+	if ( ! lynbro_login_guard_lla_offer() ) {
+		return;
+	}
+	$plan  = lynbro_login_guard_lla_plan();
+	$lines = lynbro_login_guard_lla_plan_lines( $plan );
+	$name  = lynbro_login_guard_lla_active();
+	?>
+	<div class="lynbro-section lynbro-lg-import">
+		<h2><?php esc_html_e( 'Moving over from Limit Login Attempts', 'lynbro-login-guard' ); ?></h2>
+		<p class="desc">
+			<?php
+			printf(
+				/* translators: %s: plugin name, "Limit Login Attempts" or "Limit Login Attempts Reloaded". */
+				esc_html__( '%s has settings stored on this site. Copy them here in one click; nothing of it is changed, and you deactivate it afterwards.', 'lynbro-login-guard' ),
+				esc_html( '' !== $name ? $name : 'Limit Login Attempts' )
+			);
+			?>
+		</p>
+		<?php if ( $lines ) : ?>
+			<ul class="lynbro-lg-import-plan">
+				<?php foreach ( $lines as $line ) : ?>
+					<li><?php echo esc_html( $line ); ?></li>
+				<?php endforeach; ?>
+			</ul>
+		<?php endif; ?>
+		<?php foreach ( $plan['notes'] as $note ) : ?>
+			<p class="desc"><?php echo esc_html( $note ); ?></p>
+		<?php endforeach; ?>
+		<form method="post">
+			<?php wp_nonce_field( 'lynbro_login_guard_import_lla' ); ?>
+			<button type="submit" class="button button-primary" name="lynbro_lg_action" value="import_lla"><?php esc_html_e( 'Copy these settings', 'lynbro-login-guard' ); ?></button>
+			<button type="submit" class="button-link" name="lynbro_lg_action" value="dismiss_lla"><?php esc_html_e( 'Do not offer this again', 'lynbro-login-guard' ); ?></button>
+		</form>
+	</div>
+	<?php
+}
+
+/**
+ * The "Copy these settings" and "Do not offer this again" buttons.
+ *
+ * @param string $action import_lla or dismiss_lla.
+ * @return void
+ */
+function lynbro_login_guard_handle_lla_import( $action ) {
+	check_admin_referer( 'lynbro_login_guard_import_lla' );
+	if ( ! current_user_can( 'manage_options' ) ) {
+		wp_die( esc_html__( 'You do not have permission to do that.', 'lynbro-login-guard' ) );
+	}
+	if ( 'dismiss_lla' === $action ) {
+		lynbro_login_guard_dismiss_lla();
+		return;
+	}
+	$result = lynbro_login_guard_import_lla();
+	if ( '' !== $result['error'] ) {
+		add_settings_error( LYNBRO_LOGIN_GUARD_OPTION, 'lynbro_login_guard_lla', $result['error'], 'error' );
+		return;
+	}
+	$message = __( 'Copied from Limit Login Attempts.', 'lynbro-login-guard' ) . ' ' . implode( ' ', $result['lines'] );
+	if ( '' !== lynbro_login_guard_lla_active() ) {
+		$message .= ' ' . __( 'Now deactivate Limit Login Attempts under Plugins: while both run, every failed sign-in is counted twice.', 'lynbro-login-guard' );
+	}
+	add_settings_error( LYNBRO_LOGIN_GUARD_OPTION, 'lynbro_login_guard_lla', $message, 'success' );
 }

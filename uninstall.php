@@ -21,6 +21,7 @@ function lynbro_login_guard_uninstall_site() {
 	delete_option( 'lynbro_login_guard_options' );
 	delete_option( 'lynbro_login_guard_own_settings' );
 	delete_option( 'lynbro_login_guard_version' );
+	delete_option( 'lynbro_login_guard_lla_done' );
 
 	foreach ( array( 'lynbro_login_guard_log', 'lynbro_login_guard_blocks' ) as $suffix ) {
 		$table = $wpdb->prefix . $suffix;

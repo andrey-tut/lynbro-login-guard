@@ -4,7 +4,7 @@ Tags: hide login, login security, two factor, limit login attempts, brute force
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.3
+Stable tag: 0.4.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -102,6 +102,20 @@ picture back. That secret is the one value that must never leave your site.
 * Optionally refuse a list of usernames outright — and if one of them turns out
   to belong to a real administrator, it is let through anyway, because that is
   almost certainly you.
+
+**Moving over from Limit Login Attempts**
+
+Still on Limit Login Attempts, which has not been updated since 2023, or on
+Limit Login Attempts Reloaded? Login Guard finds what it stored and shows, in
+plain sentences, what it will copy: the attempt limit and its window, the
+lockout and the longer one for repeat offenders, the addresses always allowed
+and always refused (ranges written `a-b` become CIDR blocks), the refused
+usernames, a Cloudflare address source and every lockout still running, which
+keeps its own end time. One click copies it; nothing of the old plugin is
+changed. Anything that cannot be carried over is named on the same screen, with
+the reason. While both plugins are active the overview reminds you that every
+failed sign-in is counted twice. From the command line:
+`wp lynbro-login-guard import-lla --dry-run`.
 
 **The journal**
 
@@ -273,6 +287,16 @@ using and offers to keep it, in one click, so nobody who signs in notices the
 change. Then deactivate WPS Hide Login — two plugins moving the same page take
 turns answering it, and the overview warns you while both are on.
 
+= I use Limit Login Attempts (or Limit Login Attempts Reloaded). How do I switch? =
+
+Install this plugin and open Login Guard. It lists what it found — limits,
+lockout lengths, allowed and refused addresses, refused usernames, running
+lockouts — and copies it in one click. Then deactivate Limit Login Attempts:
+while both run, every failed sign-in is counted by both. Always-allowed usernames
+are not copied, because a name is something anybody can type; allow the address
+that person signs in from instead. Rules kept in the Reloaded cloud service are
+not stored on your site, so they cannot be read from here.
+
 = Can visitors still see the new address in the "Log in" link? =
 
 Only if you let them. The Meta widget, the Log in/out block and themes that call
@@ -302,6 +326,11 @@ each address so its log names the same reason.
 4. Setting up two-factor sign-in, with the QR code drawn on your own server.
 
 == Changelog ==
+
+= 0.4.0 =
+* New: one-click move from Limit Login Attempts and Limit Login Attempts Reloaded. The overview shows exactly what will be copied — attempt limit and window, lockout and repeat-offender lockout, allowed and refused addresses (a-b ranges become CIDR blocks), refused usernames, a Cloudflare address source, running lockouts with their own end time — and says what cannot be carried over and why. Nothing of the old plugin is changed.
+* The overview warns while Limit Login Attempts is active as well, since every failed sign-in is then counted twice.
+* WP-CLI: `wp lynbro-login-guard import-lla [--dry-run]`.
 
 = 0.3.3 =
 * "Too many attempts — try again in N minutes" and "That code did not work" now stay on the sign-in screen when the site also has a snippet that replaces every sign-in error with one sentence (a common hardening tip). Before, a locked-out owner saw "wrong username or password" and kept typing the right one. Every other message is left as the snippet wants it.
@@ -365,6 +394,9 @@ each address so its log names the same reason.
 * WP-CLI commands, and a bridge to Lynbro Anti-Spam that avoids duplicate work.
 
 == Upgrade Notice ==
+
+= 0.4.0 =
+Moving from Limit Login Attempts or Limit Login Attempts Reloaded now takes one click: limits, allow and deny lists and running lockouts are copied.
 
 = 0.2.0 =
 First release on WordPress.org. Adds Cloudflare and proxy support, a one-click move from WPS Hide Login, and keeps a required second factor on.
