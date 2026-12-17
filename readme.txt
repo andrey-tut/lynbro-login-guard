@@ -4,7 +4,7 @@ Tags: hide login, login security, two factor, limit login attempts, brute force
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.4.0
+Stable tag: 0.4.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -326,6 +326,10 @@ each address so its log names the same reason.
 4. Setting up two-factor sign-in, with the QR code drawn on your own server.
 
 == Changelog ==
+
+= 0.4.1 =
+* Better Ukrainian and Russian translation: every string was checked a second time by a native-language review against the WordPress.org glossary for the language — Russian loan-words and literal phrasing replaced, plural forms checked, the same terms used throughout.
+* On a phone, wide lists in the plugin screens show each row as a card with labels, so nothing hides past the edge of the screen.
 
 = 0.4.0 =
 * New: one-click move from Limit Login Attempts and Limit Login Attempts Reloaded. The overview shows exactly what will be copied — attempt limit and window, lockout and repeat-offender lockout, allowed and refused addresses (a-b ranges become CIDR blocks), refused usernames, a Cloudflare address source, running lockouts with their own end time — and says what cannot be carried over and why. Nothing of the old plugin is changed.
